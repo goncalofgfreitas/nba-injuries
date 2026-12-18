@@ -1,7 +1,7 @@
 {
-  "count": 123,
+  "count": 127,
   "date_et": "2026-12-18",
-  "generated_at_utc": "2026-12-18T17:50:42Z",
+  "generated_at_utc": "2026-12-18T18:19:26Z",
   "ok": true,
   "players": {
     "AJ Johnson": "Out",
@@ -10,6 +10,7 @@
     "Alex Karaban": "Out",
     "Alex Sarr": "Questionable",
     "Amari Williams": "Out",
+    "Andrew Wiggins": "Out",
     "Anthony Edwards": "Out",
     "Baylor Scheierman": "Questionable",
     "Ben Saraf": "Out",
@@ -33,6 +34,7 @@
     "Cormac Ryan": "Out",
     "Dailyn Swain": "Out",
     "Darryn Peterson": "Out",
+    "Davion Mitchell": "Doubtful",
     "De'Aaron Fox": "Out",
     "De'Anthony Melton": "Questionable",
     "Devin Carter": "Out",
@@ -80,6 +82,7 @@
     "Kawhi Leonard": "Out",
     "Keegan Murray": "Out",
     "Keldon Johnson": "Out",
+    "Keshad Johnson": "Out",
     "Kevin McCullar Jr.": "Out",
     "Khalifa Diop": "Out",
     "Koa Peat": "Out",
@@ -124,9 +127,10 @@
     "Ty Jerome": "Out",
     "Tyler Herro": "Questionable",
     "Ugonna Onyenso": "Out",
+    "Vladislav Goldin": "Out",
     "Wendell Carter Jr.": "Questionable",
     "Zack Austin": "Out",
     "Zeke Nnaji": "Out"
   },
-  "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-18_12_45PM.pdf"
+  "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-18_01_15PM.pdf"
 }
