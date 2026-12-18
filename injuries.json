@@ -1,16 +1,16 @@
 {
   "count": 127,
   "date_et": "2026-12-18",
-  "generated_at_utc": "2026-12-18T22:16:12Z",
+  "generated_at_utc": "2026-12-18T22:45:57Z",
   "ok": true,
   "players": {
     "AJ Johnson": "Out",
     "Aaron Gordon": "Out",
     "Alex Caruso": "Out",
     "Alex Karaban": "Out",
-    "Alex Sarr": "Questionable",
     "Amari Williams": "Out",
     "Andrew Wiggins": "Out",
+    "Anthony Davis": "Questionable",
     "Anthony Edwards": "Out",
     "Baylor Scheierman": "Questionable",
     "Ben Saraf": "Out",
@@ -31,7 +31,6 @@
     "Christopher Cenac Jr.": "Out",
     "Coby White": "Out",
     "Collin Gillespie": "Out",
-    "Collin Murray-Boyles": "Questionable",
     "Cormac Ryan": "Out",
     "Dailyn Swain": "Out",
     "Darryn Peterson": "Out",
@@ -44,7 +43,7 @@
     "Drake Powell": "Out",
     "Draymond Green": "Out",
     "Drew Peterson": "Out",
-    "Egor Demin": "Questionable",
+    "Egor Demin": "Out",
     "Ernest Udeh Jr.": "Out",
     "Felix Okpara": "Out",
     "Franz Wagner": "Out",
@@ -59,7 +58,7 @@
     "Jaime Jaquez Jr.": "Out",
     "Jalen Williams": "Out",
     "Jamir Watkins": "Out",
-    "Jamison Battle": "Questionable",
+    "Jamison Battle": "Out",
     "Jaron Pierre Jr.": "Out",
     "Javonte Green": "Out",
     "Jayden Quaintance": "Out",
@@ -91,6 +90,7 @@
     "Kon Knueppel": "Out",
     "Kristaps Porzingis": "Out",
     "Kylan Boswell": "Out",
+    "Landry Shamet": "Out",
     "Liam McNeeley": "Out",
     "Luka Doncic": "Questionable",
     "Luke Kennard": "Questionable",
@@ -132,5 +132,5 @@
     "Zack Austin": "Out",
     "Zeke Nnaji": "Out"
   },
-  "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-18_05_15PM.pdf"
+  "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-18_05_45PM.pdf"
 }
