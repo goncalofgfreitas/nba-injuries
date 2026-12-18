@@ -1,7 +1,7 @@
 {
   "count": 122,
   "date_et": "2026-12-18",
-  "generated_at_utc": "2026-12-18T15:10:35Z",
+  "generated_at_utc": "2026-12-18T15:42:33Z",
   "ok": true,
   "players": {
     "AJ Johnson": "Out",
@@ -41,6 +41,7 @@
     "Drake Powell": "Out",
     "Draymond Green": "Questionable",
     "Drew Peterson": "Out",
+    "Egor Demin": "Questionable",
     "Ernest Udeh Jr.": "Out",
     "Felix Okpara": "Out",
     "Franz Wagner": "Out",
@@ -96,7 +97,6 @@
     "Michael Ajayi": "Out",
     "Miles McBride": "Out",
     "Mohamed Diawara": "Out",
-    "Moritz Wagner": "Probable",
     "Moses Moody": "Out",
     "Myles Turner": "Out",
     "Nae'Qwan Tomlin": "Out",
@@ -127,5 +127,5 @@
     "Zack Austin": "Out",
     "Zeke Nnaji": "Out"
   },
-  "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-18_10_00AM.pdf"
+  "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-18_10_30AM.pdf"
 }
