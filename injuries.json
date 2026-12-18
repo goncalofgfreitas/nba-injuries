@@ -1,7 +1,7 @@
 {
   "count": 127,
   "date_et": "2026-12-18",
-  "generated_at_utc": "2026-12-18T22:45:57Z",
+  "generated_at_utc": "2026-12-18T23:12:39Z",
   "ok": true,
   "players": {
     "AJ Johnson": "Out",
@@ -10,7 +10,7 @@
     "Alex Karaban": "Out",
     "Amari Williams": "Out",
     "Andrew Wiggins": "Out",
-    "Anthony Davis": "Questionable",
+    "Anthony Davis": "Out",
     "Anthony Edwards": "Out",
     "Baylor Scheierman": "Questionable",
     "Ben Saraf": "Out",
@@ -104,7 +104,7 @@
     "Myles Turner": "Out",
     "Nae'Qwan Tomlin": "Out",
     "Nate Ament": "Out",
-    "Noa Essengue": "Probable",
+    "Noa Essengue": "Questionable",
     "Noah Penda": "Out",
     "Nolan Traore": "Out",
     "PJ Hall": "Out",
@@ -132,5 +132,5 @@
     "Zack Austin": "Out",
     "Zeke Nnaji": "Out"
   },
-  "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-18_05_45PM.pdf"
+  "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-18_06_00PM.pdf"
 }
