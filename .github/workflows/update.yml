@@ -2,7 +2,7 @@ name: Update injuries
 
 on:
   schedule:
-    - cron: "*/15 * * * *"   # every 15 minutes (UTC)
+    - cron: "*/5 * * * *"    # every 5 minutes; GitHub may still start it late
   workflow_dispatch:          # adds a "Run workflow" button for manual runs
 
 permissions:
@@ -15,6 +15,7 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
+    timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
 
