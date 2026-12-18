@@ -48,8 +48,10 @@ def parse_line(line):
     first_name = match.group(2).strip()
     status = match.group(3)
 
-    # Fix missing spaces before suffixes
-    last_name = re.sub(r"(?i)(?<!\s)(Jr\.|Sr\.)$", r" \1", last_name)
+    # The PDF sometimes glues the suffix to the name (ButlerIII, ShannonJr): add the space,
+    # and give Jr/Sr their period so every name is written the same way
+    last_name = re.sub(r"(?<=[a-z])(Jr\.?|Sr\.?|III|II|IV)$", r" \1", last_name)
+    last_name = re.sub(r"\b(Jr|Sr)$", r"\1.", last_name)
 
     return f"{first_name} {last_name}", status
 
