@@ -1,7 +1,7 @@
 {
   "count": 127,
   "date_et": "2026-12-18",
-  "generated_at_utc": "2026-12-18T18:19:26Z",
+  "generated_at_utc": "2026-12-18T19:07:23Z",
   "ok": true,
   "players": {
     "AJ Johnson": "Out",
@@ -20,10 +20,11 @@
     "Bradley Beal": "Out",
     "Bronny James": "Out",
     "Bruce Thornton": "Out",
-    "Bryce McGowens": "Questionable",
+    "Bryce McGowens": "Out",
     "Cade Cunningham": "Out",
     "Caleb Wilson": "Out",
     "Cameron Boozer": "Out",
+    "Caris LeVert": "Questionable",
     "Cason Wallace": "Out",
     "Chaney Johnson": "Out",
     "Chet Holmgren": "Out",
@@ -90,7 +91,6 @@
     "Kon Knueppel": "Out",
     "Kristaps Porzingis": "Out",
     "Kylan Boswell": "Out",
-    "Kyle Kuzma": "Probable",
     "Liam McNeeley": "Out",
     "Luka Doncic": "Questionable",
     "Luke Kennard": "Questionable",
@@ -103,7 +103,7 @@
     "Moses Moody": "Out",
     "Myles Turner": "Out",
     "Nae'Qwan Tomlin": "Out",
-    "Nate Ament": "Doubtful",
+    "Nate Ament": "Out",
     "Noa Essengue": "Probable",
     "Noah Penda": "Out",
     "Nolan Traore": "Out",
@@ -132,5 +132,5 @@
     "Zack Austin": "Out",
     "Zeke Nnaji": "Out"
   },
-  "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-18_01_15PM.pdf"
+  "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-18_02_00PM.pdf"
 }
