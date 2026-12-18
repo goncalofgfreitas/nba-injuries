@@ -1,7 +1,7 @@
 {
-  "count": 127,
+  "count": 125,
   "date_et": "2026-12-18",
-  "generated_at_utc": "2026-12-18T23:12:39Z",
+  "generated_at_utc": "2026-12-18T23:38:13Z",
   "ok": true,
   "players": {
     "AJ Johnson": "Out",
@@ -12,7 +12,7 @@
     "Andrew Wiggins": "Out",
     "Anthony Davis": "Out",
     "Anthony Edwards": "Out",
-    "Baylor Scheierman": "Questionable",
+    "Baylor Scheierman": "Out",
     "Ben Saraf": "Out",
     "Ben Simmons": "Out",
     "Bennedict Mathurin": "Out",
@@ -34,7 +34,7 @@
     "Cormac Ryan": "Out",
     "Dailyn Swain": "Out",
     "Darryn Peterson": "Out",
-    "Davion Mitchell": "Doubtful",
+    "Davion Mitchell": "Out",
     "De'Aaron Fox": "Out",
     "De'Anthony Melton": "Out",
     "Devin Carter": "Out",
@@ -110,13 +110,11 @@
     "PJ Hall": "Out",
     "Paolo Banchero": "Out",
     "Paul Reed": "Out",
-    "Payton Pritchard": "Questionable",
     "Quadir Copeland": "Out",
     "Quinten Post": "Doubtful",
     "Richie Saunders": "Out",
     "Scottie Barnes": "Out",
     "Sean Pedulla": "Out",
-    "Stephen Curry": "Questionable",
     "Steven Adams": "Questionable",
     "Taurean Prince": "Out",
     "Terrence Shannon Jr.": "Out",
@@ -128,9 +126,9 @@
     "Tyler Herro": "Questionable",
     "Ugonna Onyenso": "Out",
     "Vladislav Goldin": "Out",
-    "Wendell Carter Jr.": "Questionable",
+    "Wendell Carter Jr.": "Out",
     "Zack Austin": "Out",
     "Zeke Nnaji": "Out"
   },
-  "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-18_06_00PM.pdf"
+  "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-18_06_30PM.pdf"
 }
