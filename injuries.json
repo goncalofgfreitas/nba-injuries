@@ -1,11 +1,12 @@
 {
-  "count": 31,
+  "count": 38,
   "date_et": "2026-12-19",
-  "generated_at_utc": "2026-12-19T18:21:06Z",
+  "generated_at_utc": "2026-12-19T18:59:04Z",
   "ok": true,
   "players": {
     "Aaron Wiggins": "Out",
     "Asa Newell": "Out",
+    "Brandon Miller": "Probable",
     "CJ McCollum": "Out",
     "Cam Whitmore": "Out",
     "Chris Youngblood": "Out",
@@ -13,6 +14,7 @@
     "Dereck Lively II": "Out",
     "Derrick Jones Jr.": "Questionable",
     "Franz Wagner": "Out",
+    "Hannes Steinbach": "Out",
     "Hansen Yang": "Questionable",
     "Henri Veesaar": "Out",
     "Izaiyah Nelson": "Out",
@@ -21,11 +23,16 @@
     "John Tonje": "Out",
     "Jonathan Isaac": "Out",
     "Jrue Holiday": "Questionable",
+    "Kon Knueppel": "Out",
     "Kris Dunn": "Questionable",
+    "Kylan Boswell": "Out",
     "Kyrie Irving": "Out",
+    "Liam McNeeley": "Out",
+    "Michael Ajayi": "Out",
     "Mouhamed Gueye": "Out",
     "Noah Penda": "Out",
     "P.J. Washington": "Out",
+    "PJ Hall": "Out",
     "Paolo Banchero": "Out",
     "Rafael Castro": "Doubtful",
     "Rui Hachimura": "Questionable",
@@ -36,5 +43,5 @@
     "Vit Krejci": "Out",
     "Wendell Carter Jr.": "Questionable"
   },
-  "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_01_15PM.pdf"
+  "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-19_01_45PM.pdf"
 }
