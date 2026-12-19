@@ -1,7 +1,7 @@
 {
-  "count": 125,
+  "count": 124,
   "date_et": "2026-12-18",
-  "generated_at_utc": "2026-12-19T00:04:05Z",
+  "generated_at_utc": "2026-12-19T00:52:34Z",
   "ok": true,
   "players": {
     "AJ Johnson": "Out",
@@ -92,7 +92,6 @@
     "Kylan Boswell": "Out",
     "Landry Shamet": "Out",
     "Liam McNeeley": "Out",
-    "Luka Doncic": "Questionable",
     "Luke Kennard": "Out",
     "Malik Dia": "Out",
     "Maliq Brown": "Out",
@@ -111,7 +110,7 @@
     "Paolo Banchero": "Out",
     "Paul Reed": "Out",
     "Quadir Copeland": "Out",
-    "Quinten Post": "Doubtful",
+    "Quinten Post": "Out",
     "Richie Saunders": "Out",
     "Scottie Barnes": "Out",
     "Sean Pedulla": "Out",
@@ -130,5 +129,5 @@
     "Zack Austin": "Out",
     "Zeke Nnaji": "Out"
   },
-  "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-18_07_00PM.pdf"
+  "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-18_07_45PM.pdf"
 }
