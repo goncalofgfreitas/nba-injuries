@@ -1,7 +1,7 @@
 {
   "count": 111,
   "date_et": "2026-12-20",
-  "generated_at_utc": "2026-12-20T19:56:16Z",
+  "generated_at_utc": "2026-12-20T20:28:35Z",
   "ok": true,
   "players": {
     "AJ Johnson": "Out",
@@ -35,10 +35,11 @@
     "De'Aaron Fox": "Out",
     "De'Anthony Melton": "Questionable",
     "Devin Carter": "Out",
-    "Dillon Brooks": "Doubtful",
+    "Dillon Brooks": "Out",
     "Dillon Mitchell": "Out",
     "Drake Powell": "Out",
     "Draymond Green": "Out",
+    "Drew Timme": "Out",
     "Ernest Udeh Jr.": "Out",
     "Felix Okpara": "Out",
     "GG Jackson": "Out",
@@ -80,7 +81,6 @@
     "Koa Peat": "Out",
     "Kobe Bufkin": "Out",
     "Kristaps Porzingis": "Out",
-    "Luke Kennard": "Questionable",
     "Malik Dia": "Out",
     "Maliq Brown": "Out",
     "Mark Williams": "Out",
@@ -116,5 +116,5 @@
     "YanicKonan Niederhauser": "Questionable",
     "Zack Austin": "Out"
   },
-  "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-20_02_45PM.pdf"
+  "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-20_03_15PM.pdf"
 }
