@@ -1,7 +1,7 @@
 {
   "count": 110,
   "date_et": "2026-12-20",
-  "generated_at_utc": "2026-12-20T22:39:29Z",
+  "generated_at_utc": "2026-12-20T23:17:35Z",
   "ok": true,
   "players": {
     "AJ Johnson": "Out",
@@ -10,7 +10,6 @@
     "Ajay Mitchell": "Out",
     "Alex Caruso": "Out",
     "Alex Karaban": "Out",
-    "Amari Williams": "Questionable",
     "Andrew Wiggins": "Out",
     "Asa Newell": "Out",
     "Ben Saraf": "Out",
@@ -89,13 +88,13 @@
     "Myles Turner": "Out",
     "Nae'Qwan Tomlin": "Out",
     "Nate Ament": "Out",
-    "Neemias Queta": "Questionable",
+    "Neemias Queta": "Out",
     "Nolan Traore": "Out",
     "Paul Reed": "Questionable",
     "Quadir Copeland": "Out",
     "Quenton Jackson": "Out",
     "Quinten Post": "Out",
-    "Rafael Castro": "Doubtful",
+    "Rafael Castro": "Out",
     "Richie Saunders": "Out",
     "Scottie Barnes": "Out",
     "Sean Pedulla": "Out",
@@ -109,11 +108,12 @@
     "Trendon Watford": "Out",
     "Tristan Vukcevic": "Out",
     "Ty Jerome": "Out",
+    "Tyler Herro": "Questionable",
     "Tyrese Haliburton": "Out",
     "Ugonna Onyenso": "Out",
     "Vladislav Goldin": "Out",
     "YanicKonan Niederhauser": "Out",
     "Zack Austin": "Out"
   },
-  "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-20_05_30PM.pdf"
+  "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-20_06_15PM.pdf"
 }
