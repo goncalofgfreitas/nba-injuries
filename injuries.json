@@ -1,7 +1,7 @@
 {
   "count": 110,
   "date_et": "2026-12-20",
-  "generated_at_utc": "2026-12-20T22:00:57Z",
+  "generated_at_utc": "2026-12-20T22:39:29Z",
   "ok": true,
   "players": {
     "AJ Johnson": "Out",
@@ -11,6 +11,7 @@
     "Alex Caruso": "Out",
     "Alex Karaban": "Out",
     "Amari Williams": "Questionable",
+    "Andrew Wiggins": "Out",
     "Asa Newell": "Out",
     "Ben Saraf": "Out",
     "Ben Sheppard": "Out",
@@ -21,7 +22,6 @@
     "Bradley Beal": "Out",
     "Brandon Ingram": "Probable",
     "Bruce Thornton": "Out",
-    "Bryce McGowens": "Probable",
     "CJ McCollum": "Out",
     "Cade Cunningham": "Out",
     "Cameron Boozer": "Out",
@@ -58,7 +58,7 @@
     "Jaron Pierre Jr.": "Out",
     "Javonte Green": "Questionable",
     "Jayden Quaintance": "Out",
-    "Jaylin Williams": "Questionable",
+    "Jaylin Williams": "Out",
     "Jimmy Butler III": "Out",
     "John Ukomadu": "Out",
     "Johnny Furphy": "Questionable",
@@ -106,7 +106,7 @@
     "Tobias Harris": "Out",
     "Trayce Jackson-Davis": "Out",
     "Tre Johnson": "Out",
-    "Trendon Watford": "Questionable",
+    "Trendon Watford": "Out",
     "Tristan Vukcevic": "Out",
     "Ty Jerome": "Out",
     "Tyrese Haliburton": "Out",
@@ -115,5 +115,5 @@
     "YanicKonan Niederhauser": "Out",
     "Zack Austin": "Out"
   },
-  "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-20_05_00PM.pdf"
+  "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-20_05_30PM.pdf"
 }
