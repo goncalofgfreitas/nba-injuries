@@ -1,7 +1,7 @@
 {
-  "count": 113,
+  "count": 111,
   "date_et": "2026-12-20",
-  "generated_at_utc": "2026-12-20T18:54:54Z",
+  "generated_at_utc": "2026-12-20T19:28:02Z",
   "ok": true,
   "players": {
     "AJ Johnson": "Out",
@@ -11,7 +11,6 @@
     "Alex Caruso": "Out",
     "Alex Karaban": "Out",
     "Amari Williams": "Questionable",
-    "Anthony Davis": "Questionable",
     "Asa Newell": "Out",
     "Ben Saraf": "Out",
     "Ben Sheppard": "Out",
@@ -50,13 +49,11 @@
     "Isaiah Jackson": "Questionable",
     "Jaden Bradley": "Out",
     "Jaime Jaquez Jr.": "Out",
-    "Jakob Poeltl": "Questionable",
+    "Jakob Poeltl": "Out",
     "Jalen Duren": "Out",
     "Jalen Johnson": "Out",
     "Jalen Williams": "Out",
-    "Jamal Shead": "Questionable",
     "Jamir Watkins": "Out",
-    "Jamison Battle": "Questionable",
     "Jaron Pierre Jr.": "Out",
     "Javonte Green": "Questionable",
     "Jayden Quaintance": "Out",
@@ -94,6 +91,7 @@
     "Nate Ament": "Out",
     "Neemias Queta": "Questionable",
     "Nolan Traore": "Out",
+    "Olivier-Maxence Prosper": "Questionable",
     "Paul Reed": "Questionable",
     "Quadir Copeland": "Out",
     "Quenton Jackson": "Out",
@@ -108,7 +106,7 @@
     "Thomas Sorber": "Out",
     "Tobias Harris": "Out",
     "Trayce Jackson-Davis": "Out",
-    "Tre Johnson": "Questionable",
+    "Tre Johnson": "Out",
     "Trendon Watford": "Questionable",
     "Tristan Vukcevic": "Out",
     "Ty Jerome": "Out",
@@ -118,5 +116,5 @@
     "YanicKonan Niederhauser": "Questionable",
     "Zack Austin": "Out"
   },
-  "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-20_01_45PM.pdf"
+  "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-20_02_15PM.pdf"
 }
