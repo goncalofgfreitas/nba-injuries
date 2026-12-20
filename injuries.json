@@ -1,7 +1,7 @@
 {
   "count": 113,
   "date_et": "2026-12-20",
-  "generated_at_utc": "2026-12-20T18:14:00Z",
+  "generated_at_utc": "2026-12-20T18:54:54Z",
   "ok": true,
   "players": {
     "AJ Johnson": "Out",
@@ -39,19 +39,19 @@
     "Dillon Brooks": "Doubtful",
     "Dillon Mitchell": "Out",
     "Drake Powell": "Out",
-    "Draymond Green": "Questionable",
+    "Draymond Green": "Out",
     "Ernest Udeh Jr.": "Out",
     "Felix Okpara": "Out",
     "GG Jackson": "Out",
-    "Gui Santos": "Questionable",
+    "Gui Santos": "Probable",
     "Harrison Ingram": "Out",
     "Henri Veesaar": "Out",
-    "Isaac Jones": "Questionable",
+    "Isaac Jones": "Out",
     "Isaiah Jackson": "Questionable",
     "Jaden Bradley": "Out",
     "Jaime Jaquez Jr.": "Out",
     "Jakob Poeltl": "Questionable",
-    "Jalen Duren": "Questionable",
+    "Jalen Duren": "Out",
     "Jalen Johnson": "Out",
     "Jalen Williams": "Out",
     "Jamal Shead": "Questionable",
@@ -118,5 +118,5 @@
     "YanicKonan Niederhauser": "Questionable",
     "Zack Austin": "Out"
   },
-  "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-20_01_00PM.pdf"
+  "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-20_01_45PM.pdf"
 }
