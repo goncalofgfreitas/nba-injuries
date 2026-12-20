@@ -1,7 +1,7 @@
 {
-  "count": 111,
+  "count": 110,
   "date_et": "2026-12-20",
-  "generated_at_utc": "2026-12-20T20:28:35Z",
+  "generated_at_utc": "2026-12-20T21:20:24Z",
   "ok": true,
   "players": {
     "AJ Johnson": "Out",
@@ -19,7 +19,7 @@
     "Bogoljub Markovic": "Out",
     "Braden Smith": "Questionable",
     "Bradley Beal": "Out",
-    "Brandon Ingram": "Questionable",
+    "Brandon Ingram": "Probable",
     "Bruce Thornton": "Out",
     "Bryce McGowens": "Probable",
     "CJ McCollum": "Out",
@@ -47,7 +47,7 @@
     "Harrison Ingram": "Out",
     "Henri Veesaar": "Out",
     "Isaac Jones": "Out",
-    "Isaiah Jackson": "Questionable",
+    "Isaiah Jackson": "Probable",
     "Jaden Bradley": "Out",
     "Jaime Jaquez Jr.": "Out",
     "Jakob Poeltl": "Out",
@@ -91,7 +91,6 @@
     "Nate Ament": "Out",
     "Neemias Queta": "Questionable",
     "Nolan Traore": "Out",
-    "Olivier-Maxence Prosper": "Questionable",
     "Paul Reed": "Questionable",
     "Quadir Copeland": "Out",
     "Quenton Jackson": "Out",
@@ -113,8 +112,8 @@
     "Tyrese Haliburton": "Out",
     "Ugonna Onyenso": "Out",
     "Vladislav Goldin": "Out",
-    "YanicKonan Niederhauser": "Questionable",
+    "YanicKonan Niederhauser": "Out",
     "Zack Austin": "Out"
   },
-  "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-20_03_15PM.pdf"
+  "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-20_04_15PM.pdf"
 }
