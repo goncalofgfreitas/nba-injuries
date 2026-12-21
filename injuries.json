@@ -1,13 +1,12 @@
 {
-  "count": 107,
+  "count": 103,
   "date_et": "2026-12-21",
-  "generated_at_utc": "2026-12-21T22:13:37Z",
+  "generated_at_utc": "2026-12-21T22:47:59Z",
   "ok": true,
   "players": {
     "AJ Johnson": "Out",
     "Adou Thiero": "Out",
     "Alex Karaban": "Out",
-    "Andrew Wiggins": "Questionable",
     "Anthony Edwards": "Out",
     "Ariel Hukporti": "Out",
     "Ben Saraf": "Out",
@@ -59,7 +58,6 @@
     "Jonathan Mogbo": "Out",
     "Jordan Clarkson": "Out",
     "Jordan Miller": "Out",
-    "Jrue Holiday": "Questionable",
     "Julian Reese": "Out",
     "Karim Lopez": "Out",
     "Karlo Matkovic": "Out",
@@ -84,8 +82,6 @@
     "Mohamed Diawara": "Out",
     "Myles Turner": "Out",
     "Nae'Qwan Tomlin": "Out",
-    "Nic Claxton": "Probable",
-    "Noa Essengue": "Questionable",
     "Noah Penda": "Out",
     "Nolan Traore": "Out",
     "PJ Hall": "Out",
@@ -112,5 +108,5 @@
     "Vladislav Goldin": "Out",
     "Zack Austin": "Out"
   },
-  "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_05_00PM.pdf"
+  "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_05_45PM.pdf"
 }
