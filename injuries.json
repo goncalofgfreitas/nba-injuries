@@ -1,7 +1,7 @@
 {
-  "count": 108,
+  "count": 107,
   "date_et": "2026-12-21",
-  "generated_at_utc": "2026-12-21T21:32:42Z",
+  "generated_at_utc": "2026-12-21T22:13:37Z",
   "ok": true,
   "players": {
     "AJ Johnson": "Out",
@@ -18,7 +18,6 @@
     "Braden Smith": "Out",
     "Bradley Beal": "Out",
     "Bryce Hopkins": "Out",
-    "Caleb Love": "Out",
     "Caleb Wilson": "Out",
     "Cam Whitmore": "Out",
     "Cameron Boozer": "Questionable",
@@ -28,7 +27,7 @@
     "DaRon Holmes II": "Out",
     "Damian Lillard": "Out",
     "Darius Garland": "Out",
-    "Day'Ron Sharpe": "Doubtful",
+    "Day'Ron Sharpe": "Out",
     "De'Aaron Fox": "Out",
     "Devin Vassell": "Out",
     "Dillon Brooks": "Out",
@@ -113,5 +112,5 @@
     "Vladislav Goldin": "Out",
     "Zack Austin": "Out"
   },
-  "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_04_30PM.pdf"
+  "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_05_00PM.pdf"
 }
