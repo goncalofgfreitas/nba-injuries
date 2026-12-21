@@ -1,7 +1,7 @@
 {
   "count": 102,
   "date_et": "2026-12-21",
-  "generated_at_utc": "2026-12-21T23:19:02Z",
+  "generated_at_utc": "2026-12-21T23:50:25Z",
   "ok": true,
   "players": {
     "AJ Johnson": "Out",
@@ -22,7 +22,7 @@
     "Cameron Boozer": "Questionable",
     "Caris LeVert": "Out",
     "Chris Youngblood": "Out",
-    "Collin Gillespie": "Doubtful",
+    "Collin Gillespie": "Out",
     "DaRon Holmes II": "Out",
     "Damian Lillard": "Out",
     "Darius Garland": "Out",
@@ -33,6 +33,7 @@
     "Donte DiVincenzo": "Out",
     "Drake Powell": "Out",
     "Drew Peterson": "Out",
+    "Drew Timme": "Out",
     "Egor Demin": "Probable",
     "Ernest Udeh Jr.": "Out",
     "Franz Wagner": "Out",
@@ -93,7 +94,6 @@
     "Sean Pedulla": "Out",
     "Shaedon Sharpe": "Out",
     "T.J. McConnell": "Questionable",
-    "Terrence Shannon Jr.": "Questionable",
     "Tobe Awaka": "Out",
     "Tre Donaldson": "Out",
     "Trendon Watford": "Questionable",
@@ -107,5 +107,5 @@
     "Vladislav Goldin": "Out",
     "Zack Austin": "Out"
   },
-  "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_06_15PM.pdf"
+  "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_06_45PM.pdf"
 }
