@@ -1,7 +1,7 @@
 {
-  "count": 110,
+  "count": 106,
   "date_et": "2026-12-20",
-  "generated_at_utc": "2026-12-20T23:51:27Z",
+  "generated_at_utc": "2026-12-21T00:30:59Z",
   "ok": true,
   "players": {
     "AJ Johnson": "Out",
@@ -32,7 +32,7 @@
     "Collin Gillespie": "Out",
     "Darryn Peterson": "Out",
     "De'Aaron Fox": "Out",
-    "De'Anthony Melton": "Questionable",
+    "De'Anthony Melton": "Out",
     "Devin Carter": "Out",
     "Dillon Brooks": "Out",
     "Dillon Mitchell": "Out",
@@ -42,7 +42,6 @@
     "Ernest Udeh Jr.": "Out",
     "Felix Okpara": "Out",
     "GG Jackson": "Out",
-    "Gui Santos": "Probable",
     "Harrison Ingram": "Out",
     "Henri Veesaar": "Out",
     "Isaac Jones": "Out",
@@ -55,7 +54,6 @@
     "Jalen Williams": "Out",
     "Jamir Watkins": "Out",
     "Jaron Pierre Jr.": "Out",
-    "Javonte Green": "Questionable",
     "Jayden Quaintance": "Out",
     "Jaylin Williams": "Out",
     "Jimmy Butler III": "Out",
@@ -90,7 +88,6 @@
     "Nate Ament": "Out",
     "Neemias Queta": "Out",
     "Nolan Traore": "Out",
-    "Paul Reed": "Questionable",
     "Quadir Copeland": "Out",
     "Quenton Jackson": "Out",
     "Quinten Post": "Out",
@@ -98,7 +95,6 @@
     "Richie Saunders": "Out",
     "Scottie Barnes": "Out",
     "Sean Pedulla": "Out",
-    "Stephen Curry": "Questionable",
     "Steven Adams": "Out",
     "Taurean Prince": "Out",
     "Thomas Sorber": "Out",
@@ -108,12 +104,12 @@
     "Trendon Watford": "Out",
     "Tristan Vukcevic": "Out",
     "Ty Jerome": "Out",
-    "Tyler Herro": "Questionable",
+    "Tyler Herro": "Out",
     "Tyrese Haliburton": "Out",
     "Ugonna Onyenso": "Out",
     "Vladislav Goldin": "Out",
     "YanicKonan Niederhauser": "Out",
     "Zack Austin": "Out"
   },
-  "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-20_06_45PM.pdf"
+  "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-20_07_30PM.pdf"
 }
