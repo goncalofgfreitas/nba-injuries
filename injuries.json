@@ -1,7 +1,7 @@
 {
-  "count": 103,
+  "count": 102,
   "date_et": "2026-12-21",
-  "generated_at_utc": "2026-12-21T22:47:59Z",
+  "generated_at_utc": "2026-12-21T23:19:02Z",
   "ok": true,
   "players": {
     "AJ Johnson": "Out",
@@ -30,7 +30,6 @@
     "De'Aaron Fox": "Out",
     "Devin Vassell": "Out",
     "Dillon Brooks": "Out",
-    "Dominick Barlow": "Probable",
     "Donte DiVincenzo": "Out",
     "Drake Powell": "Out",
     "Drew Peterson": "Out",
@@ -86,7 +85,7 @@
     "Nolan Traore": "Out",
     "PJ Hall": "Out",
     "Paolo Banchero": "Out",
-    "Peyton Watson": "Questionable",
+    "Peyton Watson": "Out",
     "Quenton Jackson": "Out",
     "Quinten Post": "Out",
     "Rayan Rupert": "Out",
@@ -108,5 +107,5 @@
     "Vladislav Goldin": "Out",
     "Zack Austin": "Out"
   },
-  "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_05_45PM.pdf"
+  "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_06_15PM.pdf"
 }
