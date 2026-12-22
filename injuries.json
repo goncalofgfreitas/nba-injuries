@@ -1,7 +1,7 @@
 {
-  "count": 98,
+  "count": 96,
   "date_et": "2026-12-21",
-  "generated_at_utc": "2026-12-22T01:28:45Z",
+  "generated_at_utc": "2026-12-22T02:19:54Z",
   "ok": true,
   "players": {
     "AJ Johnson": "Out",
@@ -51,7 +51,6 @@
     "Joan Beringer": "Out",
     "Joel Embiid": "Out",
     "John Tonje": "Out",
-    "Johnny Furphy": "Questionable",
     "Jonathan Isaac": "Out",
     "Jonathan Mogbo": "Out",
     "Jordan Clarkson": "Out",
@@ -72,7 +71,6 @@
     "Malik Dia": "Out",
     "Maliq Brown": "Out",
     "Mark Williams": "Out",
-    "Matisse Thybulle": "Questionable",
     "Michael Ajayi": "Out",
     "Mikel Brown Jr.": "Out",
     "Miles McBride": "Out",
@@ -90,7 +88,7 @@
     "Richie Saunders": "Out",
     "Sean Pedulla": "Out",
     "Shaedon Sharpe": "Out",
-    "T.J. McConnell": "Questionable",
+    "T.J. McConnell": "Out",
     "Tobe Awaka": "Out",
     "Tre Donaldson": "Out",
     "Trevon Brazile": "Out",
@@ -103,5 +101,5 @@
     "Vladislav Goldin": "Out",
     "Zack Austin": "Out"
   },
-  "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_08_15PM.pdf"
+  "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_09_15PM.pdf"
 }
