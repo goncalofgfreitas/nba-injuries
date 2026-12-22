@@ -1,7 +1,7 @@
 {
-  "count": 100,
+  "count": 98,
   "date_et": "2026-12-21",
-  "generated_at_utc": "2026-12-22T00:21:04Z",
+  "generated_at_utc": "2026-12-22T01:28:45Z",
   "ok": true,
   "players": {
     "AJ Johnson": "Out",
@@ -19,7 +19,6 @@
     "Bryce Hopkins": "Out",
     "Caleb Wilson": "Out",
     "Cam Whitmore": "Out",
-    "Cameron Boozer": "Questionable",
     "Caris LeVert": "Out",
     "Chris Youngblood": "Out",
     "Collin Gillespie": "Out",
@@ -41,7 +40,6 @@
     "Hannes Steinbach": "Out",
     "Isaiah Evans": "Out",
     "Isaiah Jackson": "Out",
-    "Isaiah Stewart": "Questionable",
     "Izaiyah Nelson": "Out",
     "Jahmai Mashack": "Out",
     "Jaime Jaquez Jr.": "Out",
@@ -105,5 +103,5 @@
     "Vladislav Goldin": "Out",
     "Zack Austin": "Out"
   },
-  "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_07_15PM.pdf"
+  "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-21_08_15PM.pdf"
 }
