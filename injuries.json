@@ -1,7 +1,7 @@
 {
-  "count": 137,
+  "count": 133,
   "date_et": "2026-12-23",
-  "generated_at_utc": "2026-12-23T23:28:18Z",
+  "generated_at_utc": "2026-12-23T23:58:10Z",
   "ok": true,
   "players": {
     "AJ Johnson": "Out",
@@ -30,16 +30,13 @@
     "Charles Bassey": "Probable",
     "Chet Holmgren": "Out",
     "Chris Youngblood": "Out",
-    "Christopher Cenac Jr.": "Questionable",
     "Collin Gillespie": "Questionable",
     "Damian Lillard": "Out",
     "Darryn Peterson": "Out",
     "De'Aaron Fox": "Out",
     "De'Anthony Melton": "Out",
     "Dereck Lively II": "Out",
-    "Devin Carter": "Questionable",
     "Dillon Brooks": "Out",
-    "Dillon Mitchell": "Questionable",
     "Donte DiVincenzo": "Out",
     "Draymond Green": "Questionable",
     "Ernest Udeh Jr.": "Out",
@@ -56,13 +53,13 @@
     "Jabari Smith Jr.": "Out",
     "Jaden Bradley": "Out",
     "Jaime Jaquez Jr.": "Out",
-    "Jakob Poeltl": "Questionable",
+    "Jakob Poeltl": "Out",
     "Jalen Duren": "Out",
     "Jalen Johnson": "Out",
     "Jalen Smith": "Out",
     "Jalen Williams": "Out",
     "Jamir Watkins": "Out",
-    "Jamison Battle": "Questionable",
+    "Jamison Battle": "Out",
     "Jaron Pierre Jr.": "Out",
     "Jase Richardson": "Out",
     "Jayden Quaintance": "Out",
@@ -109,7 +106,6 @@
     "Nae'Qwan Tomlin": "Out",
     "Naji Marshall": "Questionable",
     "Nate Ament": "Questionable",
-    "Neemias Queta": "Probable",
     "Noa Essengue": "Out",
     "Noah Penda": "Out",
     "Nolan Traore": "Out",
@@ -142,5 +138,5 @@
     "Zack Austin": "Out",
     "Zion Williamson": "Out"
   },
-  "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-23_06_15PM.pdf"
+  "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-23_06_45PM.pdf"
 }
