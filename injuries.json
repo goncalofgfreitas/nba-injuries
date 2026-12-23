@@ -1,7 +1,7 @@
 {
-  "count": 108,
+  "count": 105,
   "date_et": "2026-12-23",
-  "generated_at_utc": "2026-12-23T16:33:07Z",
+  "generated_at_utc": "2026-12-23T17:21:05Z",
   "ok": true,
   "players": {
     "AJ Johnson": "Out",
@@ -40,7 +40,6 @@
     "Goga Bitadze": "Out",
     "Harrison Ingram": "Out",
     "Henri Veesaar": "Out",
-    "Isaiah Evans": "Out",
     "Isaiah Jackson": "Out",
     "Ivica Zubac": "Questionable",
     "Izaiyah Nelson": "Out",
@@ -51,6 +50,7 @@
     "Jalen Johnson": "Out",
     "Jalen Smith": "Out",
     "Jaron Pierre Jr.": "Out",
+    "Jase Richardson": "Out",
     "Jayden Quaintance": "Out",
     "Jaylen Wells": "Doubtful",
     "Jaylon Tyson": "Questionable",
@@ -68,7 +68,6 @@
     "Keaton Wagler": "Out",
     "Keegan Murray": "Out",
     "Keldon Johnson": "Out",
-    "Keshad Johnson": "Questionable",
     "Khalifa Diop": "Out",
     "Koa Peat": "Out",
     "Kobe Bufkin": "Out",
@@ -97,21 +96,19 @@
     "Quenton Jackson": "Out",
     "Quinten Post": "Out",
     "Rafael Castro": "Questionable",
-    "Rayan Rupert": "Doubtful",
+    "Rayan Rupert": "Probable",
     "Richie Saunders": "Out",
     "Robert Williams III": "Questionable",
     "Shaedon Sharpe": "Out",
     "T.J. McConnell": "Questionable",
     "Tari Eason": "Questionable",
-    "Terrence Shannon Jr.": "Questionable",
-    "Tre Donaldson": "Questionable",
+    "Terrence Shannon Jr.": "Out",
     "Trevon Brazile": "Out",
     "Ty Jerome": "Out",
     "Tyler Herro": "Questionable",
     "Tyrese Haliburton": "Out",
     "Vit Krejci": "Out",
-    "Vladislav Goldin": "Questionable",
     "Zack Austin": "Out"
   },
-  "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-23_11_30AM.pdf"
+  "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-23_12_15PM.pdf"
 }
