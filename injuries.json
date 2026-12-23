@@ -1,13 +1,13 @@
 {
   "count": 108,
   "date_et": "2026-12-23",
-  "generated_at_utc": "2026-12-23T15:53:18Z",
+  "generated_at_utc": "2026-12-23T16:33:07Z",
   "ok": true,
   "players": {
     "AJ Johnson": "Out",
     "Aaron Wiggins": "Out",
     "Adou Thiero": "Questionable",
-    "Amari Williams": "Questionable",
+    "Amari Williams": "Out",
     "Anthony Edwards": "Out",
     "Ariel Hukporti": "Out",
     "Asa Newell": "Out",
@@ -18,7 +18,7 @@
     "Braden Smith": "Questionable",
     "Bradley Beal": "Out",
     "CJ McCollum": "Out",
-    "Caleb Wilson": "Doubtful",
+    "Caleb Wilson": "Out",
     "Cam Whitmore": "Out",
     "Caris LeVert": "Out",
     "Cedric Coward": "Questionable",
@@ -28,7 +28,6 @@
     "Daeqwon Plowden": "Questionable",
     "Damian Lillard": "Out",
     "Darryn Peterson": "Out",
-    "Day'Ron Sharpe": "Questionable",
     "De'Aaron Fox": "Out",
     "Devin Carter": "Questionable",
     "Dillon Brooks": "Out",
@@ -89,10 +88,11 @@
     "Nae'Qwan Tomlin": "Out",
     "Nate Ament": "Questionable",
     "Neemias Queta": "Probable",
-    "Noa Essengue": "Questionable",
+    "Noa Essengue": "Doubtful",
     "Noah Penda": "Out",
     "Nolan Traore": "Out",
     "Paolo Banchero": "Out",
+    "Patrick Williams": "Questionable",
     "Peyton Watson": "Questionable",
     "Quenton Jackson": "Out",
     "Quinten Post": "Out",
@@ -113,5 +113,5 @@
     "Vladislav Goldin": "Questionable",
     "Zack Austin": "Out"
   },
-  "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-23_10_45AM.pdf"
+  "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-23_11_30AM.pdf"
 }
