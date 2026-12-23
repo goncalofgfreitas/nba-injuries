@@ -1,12 +1,14 @@
 {
-  "count": 122,
+  "count": 129,
   "date_et": "2026-12-23",
-  "generated_at_utc": "2026-12-23T19:27:44Z",
+  "generated_at_utc": "2026-12-23T20:05:17Z",
   "ok": true,
   "players": {
     "AJ Johnson": "Out",
     "Aaron Wiggins": "Out",
     "Adou Thiero": "Questionable",
+    "Ajay Mitchell": "Out",
+    "Alex Caruso": "Out",
     "Amari Williams": "Out",
     "Anthony Davis": "Questionable",
     "Anthony Edwards": "Out",
@@ -23,7 +25,9 @@
     "Caleb Wilson": "Out",
     "Cam Whitmore": "Out",
     "Caris LeVert": "Out",
+    "Cason Wallace": "Out",
     "Cedric Coward": "Questionable",
+    "Chet Holmgren": "Out",
     "Chris Youngblood": "Out",
     "Christopher Cenac Jr.": "Questionable",
     "Collin Gillespie": "Questionable",
@@ -55,12 +59,14 @@
     "Jalen Duren": "Out",
     "Jalen Johnson": "Out",
     "Jalen Smith": "Out",
+    "Jalen Williams": "Out",
     "Jamir Watkins": "Out",
     "Jamison Battle": "Questionable",
     "Jaron Pierre Jr.": "Out",
     "Jase Richardson": "Out",
     "Jayden Quaintance": "Out",
     "Jaylen Wells": "Questionable",
+    "Jaylin Williams": "Out",
     "Jaylon Tyson": "Out",
     "Joan Beringer": "Out",
     "Joel Embiid": "Out",
@@ -116,6 +122,7 @@
     "Tari Eason": "Questionable",
     "Taurean Prince": "Out",
     "Terrence Shannon Jr.": "Out",
+    "Thomas Sorber": "Out",
     "Trayce Jackson-Davis": "Out",
     "Trevon Brazile": "Out",
     "Tristan Vukcevic": "Out",
@@ -127,5 +134,5 @@
     "Zack Austin": "Out",
     "Zion Williamson": "Out"
   },
-  "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-23_02_15PM.pdf"
+  "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-23_03_00PM.pdf"
 }
