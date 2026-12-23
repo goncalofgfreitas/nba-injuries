@@ -1,13 +1,14 @@
 {
-  "count": 105,
+  "count": 110,
   "date_et": "2026-12-23",
-  "generated_at_utc": "2026-12-23T17:21:05Z",
+  "generated_at_utc": "2026-12-23T17:59:15Z",
   "ok": true,
   "players": {
     "AJ Johnson": "Out",
     "Aaron Wiggins": "Out",
     "Adou Thiero": "Questionable",
     "Amari Williams": "Out",
+    "Anthony Davis": "Questionable",
     "Anthony Edwards": "Out",
     "Ariel Hukporti": "Out",
     "Asa Newell": "Out",
@@ -49,6 +50,7 @@
     "Jalen Brunson": "Questionable",
     "Jalen Johnson": "Out",
     "Jalen Smith": "Out",
+    "Jamir Watkins": "Out",
     "Jaron Pierre Jr.": "Out",
     "Jase Richardson": "Out",
     "Jayden Quaintance": "Out",
@@ -63,8 +65,9 @@
     "Jordan Miller": "Out",
     "Josh Green": "Out",
     "Julian Reese": "Out",
+    "Justin Champagnie": "Out",
     "Karim Lopez": "Out",
-    "Karlo Matkovic": "Questionable",
+    "Karlo Matkovic": "Out",
     "Keaton Wagler": "Out",
     "Keegan Murray": "Out",
     "Keldon Johnson": "Out",
@@ -104,11 +107,13 @@
     "Tari Eason": "Questionable",
     "Terrence Shannon Jr.": "Out",
     "Trevon Brazile": "Out",
+    "Tristan Vukcevic": "Out",
     "Ty Jerome": "Out",
     "Tyler Herro": "Questionable",
     "Tyrese Haliburton": "Out",
     "Vit Krejci": "Out",
-    "Zack Austin": "Out"
+    "Zack Austin": "Out",
+    "Zion Williamson": "Out"
   },
-  "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-23_12_15PM.pdf"
+  "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-23_12_45PM.pdf"
 }
