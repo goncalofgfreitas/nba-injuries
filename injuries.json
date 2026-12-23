@@ -1,7 +1,7 @@
 {
-  "count": 35,
+  "count": 33,
   "date_et": "2026-12-22",
-  "generated_at_utc": "2026-12-23T02:18:21Z",
+  "generated_at_utc": "2026-12-23T03:02:23Z",
   "ok": true,
   "players": {
     "Ajay Mitchell": "Out",
@@ -10,7 +10,7 @@
     "Cade Cunningham": "Out",
     "Cason Wallace": "Out",
     "Chet Holmgren": "Out",
-    "De'Anthony Melton": "Questionable",
+    "De'Anthony Melton": "Out",
     "Dereck Lively II": "Out",
     "Draymond Green": "Out",
     "Isaac Jones": "Out",
@@ -27,18 +27,16 @@
     "Kristaps Porzingis": "Out",
     "Kyrie Irving": "Out",
     "Moses Moody": "Out",
-    "Naji Marshall": "Questionable",
     "P.J. Washington": "Out",
     "Scottie Barnes": "Out",
-    "Sergio deLarrea": "Probable",
     "Stephen Curry": "Out",
     "Tarik Biberovic": "Out",
     "Taurean Prince": "Out",
     "Thomas Sorber": "Out",
-    "Tobi Lawal": "Questionable",
+    "Tobi Lawal": "Out",
     "Trayce Jackson-Davis": "Out",
     "Tristan Vukcevic": "Out",
     "Ugonna Onyenso": "Out"
   },
-  "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-22_09_15PM.pdf"
+  "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-22_10_00PM.pdf"
 }
