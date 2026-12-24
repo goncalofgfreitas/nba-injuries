@@ -1,7 +1,7 @@
 {
-  "count": 126,
+  "count": 123,
   "date_et": "2026-12-23",
-  "generated_at_utc": "2026-12-24T02:28:47Z",
+  "generated_at_utc": "2026-12-24T03:15:53Z",
   "ok": true,
   "players": {
     "AJ Johnson": "Out",
@@ -24,7 +24,6 @@
     "Cam Whitmore": "Out",
     "Caris LeVert": "Out",
     "Cason Wallace": "Out",
-    "Charles Bassey": "Probable",
     "Chet Holmgren": "Out",
     "Chris Youngblood": "Out",
     "Collin Gillespie": "Out",
@@ -35,7 +34,6 @@
     "Dereck Lively II": "Out",
     "Dillon Brooks": "Out",
     "Donte DiVincenzo": "Out",
-    "Draymond Green": "Questionable",
     "Drew Timme": "Out",
     "Ernest Udeh Jr.": "Out",
     "Franz Wagner": "Out",
@@ -98,7 +96,7 @@
     "Moussa Diabate": "Out",
     "Myles Turner": "Out",
     "Nae'Qwan Tomlin": "Out",
-    "Naji Marshall": "Questionable",
+    "Naji Marshall": "Out",
     "Nate Ament": "Out",
     "Noa Essengue": "Out",
     "Noah Penda": "Out",
@@ -114,8 +112,7 @@
     "Scottie Barnes": "Out",
     "Sean Pedulla": "Out",
     "Shaedon Sharpe": "Out",
-    "Stephen Curry": "Questionable",
-    "Tarik Biberovic": "Questionable",
+    "Tarik Biberovic": "Out",
     "Taurean Prince": "Out",
     "Terrence Shannon Jr.": "Out",
     "Thomas Sorber": "Out",
@@ -131,5 +128,5 @@
     "Zack Austin": "Out",
     "Zion Williamson": "Out"
   },
-  "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-23_09_15PM.pdf"
+  "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-23_10_15PM.pdf"
 }
