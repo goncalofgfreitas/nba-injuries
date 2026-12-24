@@ -1,7 +1,7 @@
 {
-  "count": 133,
+  "count": 131,
   "date_et": "2026-12-23",
-  "generated_at_utc": "2026-12-23T23:58:10Z",
+  "generated_at_utc": "2026-12-24T00:35:04Z",
   "ok": true,
   "players": {
     "AJ Johnson": "Out",
@@ -17,7 +17,6 @@
     "Ben Sheppard": "Out",
     "Ben Simmons": "Out",
     "Bennedict Mathurin": "Out",
-    "Bones Hyland": "Questionable",
     "Braden Smith": "Questionable",
     "Bradley Beal": "Out",
     "CJ McCollum": "Out",
@@ -26,7 +25,6 @@
     "Cam Whitmore": "Out",
     "Caris LeVert": "Out",
     "Cason Wallace": "Out",
-    "Cedric Coward": "Questionable",
     "Charles Bassey": "Probable",
     "Chet Holmgren": "Out",
     "Chris Youngblood": "Out",
@@ -52,6 +50,7 @@
     "Ja Morant": "Out",
     "Jabari Smith Jr.": "Out",
     "Jaden Bradley": "Out",
+    "Jahmai Mashack": "Out",
     "Jaime Jaquez Jr.": "Out",
     "Jakob Poeltl": "Out",
     "Jalen Duren": "Out",
@@ -63,7 +62,6 @@
     "Jaron Pierre Jr.": "Out",
     "Jase Richardson": "Out",
     "Jayden Quaintance": "Out",
-    "Jaylen Wells": "Questionable",
     "Jaylin Williams": "Out",
     "Jaylon Tyson": "Out",
     "Jett Howard": "Out",
@@ -105,7 +103,7 @@
     "Myles Turner": "Out",
     "Nae'Qwan Tomlin": "Out",
     "Naji Marshall": "Questionable",
-    "Nate Ament": "Questionable",
+    "Nate Ament": "Out",
     "Noa Essengue": "Out",
     "Noah Penda": "Out",
     "Nolan Traore": "Out",
@@ -138,5 +136,5 @@
     "Zack Austin": "Out",
     "Zion Williamson": "Out"
   },
-  "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-23_06_45PM.pdf"
+  "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-23_07_30PM.pdf"
 }
