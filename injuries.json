@@ -1,7 +1,7 @@
 {
-  "count": 83,
+  "count": 82,
   "date_et": "2026-12-26",
-  "generated_at_utc": "2026-12-26T21:09:35Z",
+  "generated_at_utc": "2026-12-26T21:37:16Z",
   "ok": true,
   "players": {
     "AJ Johnson": "Out",
@@ -51,7 +51,7 @@
     "Josh Green": "Out",
     "Julian Reese": "Out",
     "Justin Champagnie": "Out",
-    "Jusuf Nurkic": "Questionable",
+    "Jusuf Nurkic": "Out",
     "Karim Lopez": "Out",
     "Kawhi Leonard": "Out",
     "Koa Peat": "Out",
@@ -60,7 +60,6 @@
     "Kon Knueppel": "Out",
     "Kyrie Irving": "Out",
     "Kyshawn George": "Out",
-    "Lauri Markkanen": "Questionable",
     "Malik Dia": "Out",
     "Mark Williams": "Out",
     "Mouhamed Gueye": "Out",
@@ -88,5 +87,5 @@
     "Ugonna Onyenso": "Out",
     "Vit Krejci": "Out"
   },
-  "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-26_04_00PM.pdf"
+  "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-26_04_30PM.pdf"
 }
