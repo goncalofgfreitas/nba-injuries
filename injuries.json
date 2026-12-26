@@ -1,12 +1,12 @@
 {
-  "count": 82,
+  "count": 83,
   "date_et": "2026-12-26",
-  "generated_at_utc": "2026-12-26T16:37:20Z",
+  "generated_at_utc": "2026-12-26T17:08:48Z",
   "ok": true,
   "players": {
     "AJ Johnson": "Out",
     "Aaron Wiggins": "Out",
-    "Anthony Davis": "Questionable",
+    "Anthony Davis": "Out",
     "Asa Newell": "Out",
     "Ben Saraf": "Out",
     "Ben Sheppard": "Out",
@@ -22,6 +22,7 @@
     "Damian Lillard": "Out",
     "Darius Garland": "Out",
     "Darryn Peterson": "Out",
+    "Deandre Ayton": "Questionable",
     "Dereck Lively II": "Out",
     "Dillon Brooks": "Out",
     "Drake Powell": "Out",
@@ -42,7 +43,7 @@
     "Jamir Watkins": "Out",
     "Jamison Battle": "Questionable",
     "Jaron Pierre Jr.": "Out",
-    "Jase Richardson": "Questionable",
+    "Jase Richardson": "Out",
     "Jett Howard": "Out",
     "Jonas Aidoo": "Out",
     "Jonathan Isaac": "Out",
@@ -58,7 +59,7 @@
     "Kobe Bufkin": "Out",
     "Kon Knueppel": "Out",
     "Kyrie Irving": "Out",
-    "Kyshawn George": "Questionable",
+    "Kyshawn George": "Out",
     "Lauri Markkanen": "Questionable",
     "Malik Dia": "Out",
     "Mark Williams": "Out",
@@ -87,5 +88,5 @@
     "Ugonna Onyenso": "Out",
     "Vit Krejci": "Out"
   },
-  "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-26_11_30AM.pdf"
+  "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-26_12_00PM.pdf"
 }
