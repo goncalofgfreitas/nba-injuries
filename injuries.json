@@ -1,7 +1,7 @@
 {
-  "count": 80,
+  "count": 81,
   "date_et": "2026-12-26",
-  "generated_at_utc": "2026-12-26T18:00:43Z",
+  "generated_at_utc": "2026-12-26T18:31:13Z",
   "ok": true,
   "players": {
     "AJ Johnson": "Out",
@@ -24,6 +24,7 @@
     "Dereck Lively II": "Out",
     "Dillon Brooks": "Out",
     "Drake Powell": "Out",
+    "Elijah Harkless": "Out",
     "Franz Wagner": "Out",
     "GG Jackson": "Out",
     "Goga Bitadze": "Out",
@@ -71,7 +72,7 @@
     "Patrick Williams": "Out",
     "Quenton Jackson": "Out",
     "Quinten Post": "Out",
-    "Rafael Castro": "Questionable",
+    "Rafael Castro": "Out",
     "Richie Saunders": "Out",
     "Scottie Barnes": "Out",
     "Shaedon Sharpe": "Out",
@@ -85,5 +86,5 @@
     "Ugonna Onyenso": "Out",
     "Vit Krejci": "Out"
   },
-  "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-26_01_00PM.pdf"
+  "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-26_01_30PM.pdf"
 }
