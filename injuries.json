@@ -1,7 +1,7 @@
 {
-  "count": 79,
+  "count": 78,
   "date_et": "2026-12-26",
-  "generated_at_utc": "2026-12-26T23:56:00Z",
+  "generated_at_utc": "2026-12-27T00:22:55Z",
   "ok": true,
   "players": {
     "AJ Johnson": "Out",
@@ -17,13 +17,13 @@
     "Chaney Johnson": "Out",
     "Chris Youngblood": "Out",
     "Coby White": "Out",
-    "Collin Gillespie": "Questionable",
     "Damian Lillard": "Out",
     "Darius Garland": "Out",
     "Darryn Peterson": "Out",
     "Dereck Lively II": "Out",
     "Dillon Brooks": "Out",
     "Drake Powell": "Out",
+    "Drew Timme": "Out",
     "Elijah Harkless": "Out",
     "Franz Wagner": "Out",
     "GG Jackson": "Out",
@@ -62,11 +62,11 @@
     "Mark Williams": "Out",
     "Mouhamed Gueye": "Out",
     "Moussa Diabate": "Out",
-    "Naji Marshall": "Probable",
     "Noah Penda": "Out",
     "Nolan Traore": "Out",
     "P.J. Washington": "Out",
     "Paolo Banchero": "Out",
+    "Pat Spencer": "Out",
     "Patrick Williams": "Out",
     "Quenton Jackson": "Out",
     "Quinten Post": "Out",
@@ -74,9 +74,8 @@
     "Richie Saunders": "Out",
     "Scottie Barnes": "Out",
     "Shaedon Sharpe": "Out",
-    "Tarik Biberovic": "Probable",
     "Taurean Prince": "Out",
-    "Tobi Lawal": "Doubtful",
+    "Tobi Lawal": "Out",
     "Trayce Jackson-Davis": "Out",
     "Tristan Vukcevic": "Out",
     "Ty Jerome": "Out",
@@ -84,5 +83,5 @@
     "Ugonna Onyenso": "Out",
     "Vit Krejci": "Out"
   },
-  "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-26_06_45PM.pdf"
+  "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-26_07_15PM.pdf"
 }
