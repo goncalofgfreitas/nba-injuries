@@ -1,7 +1,7 @@
 {
-  "count": 108,
+  "count": 109,
   "date_et": "2026-12-27",
-  "generated_at_utc": "2026-12-27T20:16:48Z",
+  "generated_at_utc": "2026-12-27T20:48:13Z",
   "ok": true,
   "players": {
     "Aaron Nesmith": "Out",
@@ -59,7 +59,7 @@
     "Jonathan Isaac": "Out",
     "Jonathan Kuminga": "Questionable",
     "Jonathan Mogbo": "Out",
-    "Jordan McLaughlin": "Doubtful",
+    "Jordan McLaughlin": "Out",
     "Josh Green": "Out",
     "Julian Phillips": "Out",
     "Justin Champagnie": "Out",
@@ -99,6 +99,7 @@
     "Shai Gilgeous-Alexander": "Out",
     "Spencer Jones": "Out",
     "Stephen Curry": "Probable",
+    "Stephon Castle": "Questionable",
     "T.J. McConnell": "Questionable",
     "Taurean Prince": "Out",
     "Terrence Shannon Jr.": "Out",
@@ -113,5 +114,5 @@
     "Will Riley": "Questionable",
     "Zack Austin": "Out"
   },
-  "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-27_03_15PM.pdf"
+  "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-27_03_45PM.pdf"
 }
