@@ -1,7 +1,7 @@
 {
-  "count": 63,
+  "count": 69,
   "date_et": "2026-12-27",
-  "generated_at_utc": "2026-12-27T17:18:21Z",
+  "generated_at_utc": "2026-12-27T17:46:04Z",
   "ok": true,
   "players": {
     "Ajay Mitchell": "Out",
@@ -26,6 +26,7 @@
     "Jabari Smith Jr.": "Probable",
     "Jaime Jaquez Jr.": "Out",
     "Jalen Williams": "Out",
+    "Jamir Watkins": "Out",
     "Jase Richardson": "Out",
     "Jayden Quaintance": "Out",
     "Jaylen Clark": "Out",
@@ -38,12 +39,14 @@
     "Jonathan Kuminga": "Questionable",
     "Jonathan Mogbo": "Out",
     "Julian Phillips": "Out",
+    "Justin Champagnie": "Out",
     "Kam Jones": "Out",
     "Keegan Murray": "Out",
     "Keldon Johnson": "Out",
     "Kevin Porter Jr.": "Questionable",
     "Kristaps Porzingis": "Out",
     "Kyle Kuzma": "Out",
+    "Kyshawn George": "Out",
     "Landry Shamet": "Questionable",
     "Leaky Black": "Out",
     "Luka Doncic": "Doubtful",
@@ -57,6 +60,7 @@
     "Ousmane Dieng": "Out",
     "Paolo Banchero": "Out",
     "Quadir Copeland": "Out",
+    "Rocco Zikarsky": "Out",
     "Rui Hachimura": "Doubtful",
     "Sean Pedulla": "Out",
     "Shai Gilgeous-Alexander": "Out",
@@ -65,8 +69,10 @@
     "Terrence Shannon Jr.": "Out",
     "Thomas Sorber": "Out",
     "Trevon Brazile": "Out",
+    "Tristan Vukcevic": "Out",
     "Victor Wembanyama": "Doubtful",
+    "Will Riley": "Questionable",
     "Zack Austin": "Out"
   },
-  "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-27_12_15PM.pdf"
+  "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-27_12_45PM.pdf"
 }
