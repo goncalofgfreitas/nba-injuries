@@ -1,7 +1,7 @@
 {
   "count": 119,
   "date_et": "2026-12-27",
-  "generated_at_utc": "2026-12-27T23:39:45Z",
+  "generated_at_utc": "2026-12-28T00:08:57Z",
   "ok": true,
   "players": {
     "Aaron Nesmith": "Out",
@@ -11,6 +11,7 @@
     "Anthony Edwards": "Out",
     "Ariel Hukporti": "Out",
     "Asa Newell": "Out",
+    "Austin Reaves": "Questionable",
     "Baba Miller": "Questionable",
     "Ben Saraf": "Out",
     "Ben Sheppard": "Out",
@@ -21,7 +22,7 @@
     "Bruce Thornton": "Out",
     "CJ McCollum": "Out",
     "Cade Cunningham": "Out",
-    "Cameron Carr": "Questionable",
+    "Cameron Carr": "Doubtful",
     "Cason Wallace": "Out",
     "Chaney Johnson": "Out",
     "Chet Holmgren": "Out",
@@ -60,7 +61,7 @@
     "Joan Beringer": "Out",
     "Joel Embiid": "Doubtful",
     "John Collins": "Out",
-    "Johnny Furphy": "Questionable",
+    "Johnny Furphy": "Out",
     "Jonas Aidoo": "Out",
     "Jonathan Isaac": "Out",
     "Jonathan Kuminga": "Questionable",
@@ -103,14 +104,13 @@
     "Richie Saunders": "Out",
     "Robert Williams III": "Out",
     "Rocco Zikarsky": "Out",
-    "Rui Hachimura": "Doubtful",
+    "Rui Hachimura": "Out",
     "Scotty Pippen Jr.": "Questionable",
     "Sean Pedulla": "Out",
     "Shaedon Sharpe": "Out",
     "Shai Gilgeous-Alexander": "Out",
     "Spencer Jones": "Out",
     "Stephen Curry": "Probable",
-    "T.J. McConnell": "Questionable",
     "Taurean Prince": "Out",
     "Terrence Shannon Jr.": "Out",
     "Thomas Sorber": "Out",
@@ -124,5 +124,5 @@
     "Vit Krejci": "Out",
     "Zack Austin": "Out"
   },
-  "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-27_06_30PM.pdf"
+  "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-27_07_00PM.pdf"
 }
