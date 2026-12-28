@@ -1,7 +1,7 @@
 {
-  "count": 117,
+  "count": 114,
   "date_et": "2026-12-27",
-  "generated_at_utc": "2026-12-28T01:09:19Z",
+  "generated_at_utc": "2026-12-28T02:08:40Z",
   "ok": true,
   "players": {
     "Aaron Nesmith": "Out",
@@ -11,7 +11,6 @@
     "Anthony Edwards": "Out",
     "Ariel Hukporti": "Out",
     "Asa Newell": "Out",
-    "Austin Reaves": "Questionable",
     "Baba Miller": "Out",
     "Ben Saraf": "Out",
     "Ben Sheppard": "Out",
@@ -59,7 +58,6 @@
     "Jaylon Tyson": "Out",
     "Jimmy Butler III": "Out",
     "Joan Beringer": "Out",
-    "Joel Embiid": "Questionable",
     "John Collins": "Out",
     "Johnny Furphy": "Out",
     "Jonas Aidoo": "Out",
@@ -76,7 +74,7 @@
     "Keegan Murray": "Out",
     "Keldon Johnson": "Out",
     "Kon Knueppel": "Out",
-    "Kris Murray": "Questionable",
+    "Kris Murray": "Out",
     "Kristaps Porzingis": "Out",
     "Kyle Kuzma": "Out",
     "Kyshawn George": "Out",
@@ -104,7 +102,6 @@
     "Robert Williams III": "Out",
     "Rocco Zikarsky": "Out",
     "Rui Hachimura": "Out",
-    "Scotty Pippen Jr.": "Questionable",
     "Sean Pedulla": "Out",
     "Shaedon Sharpe": "Out",
     "Shai Gilgeous-Alexander": "Out",
@@ -122,5 +119,5 @@
     "Vit Krejci": "Out",
     "Zack Austin": "Out"
   },
-  "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-27_08_00PM.pdf"
+  "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-27_09_00PM.pdf"
 }
