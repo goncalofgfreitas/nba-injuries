@@ -1,7 +1,7 @@
 {
-  "count": 119,
+  "count": 117,
   "date_et": "2026-12-27",
-  "generated_at_utc": "2026-12-28T00:08:57Z",
+  "generated_at_utc": "2026-12-28T01:09:19Z",
   "ok": true,
   "players": {
     "Aaron Nesmith": "Out",
@@ -12,7 +12,7 @@
     "Ariel Hukporti": "Out",
     "Asa Newell": "Out",
     "Austin Reaves": "Questionable",
-    "Baba Miller": "Questionable",
+    "Baba Miller": "Out",
     "Ben Saraf": "Out",
     "Ben Sheppard": "Out",
     "Ben Simmons": "Out",
@@ -22,7 +22,7 @@
     "Bruce Thornton": "Out",
     "CJ McCollum": "Out",
     "Cade Cunningham": "Out",
-    "Cameron Carr": "Doubtful",
+    "Cameron Carr": "Out",
     "Cason Wallace": "Out",
     "Chaney Johnson": "Out",
     "Chet Holmgren": "Out",
@@ -59,12 +59,11 @@
     "Jaylon Tyson": "Out",
     "Jimmy Butler III": "Out",
     "Joan Beringer": "Out",
-    "Joel Embiid": "Doubtful",
+    "Joel Embiid": "Questionable",
     "John Collins": "Out",
     "Johnny Furphy": "Out",
     "Jonas Aidoo": "Out",
     "Jonathan Isaac": "Out",
-    "Jonathan Kuminga": "Questionable",
     "Jonathan Mogbo": "Out",
     "Jordan McLaughlin": "Out",
     "Jordan Miller": "Out",
@@ -83,7 +82,7 @@
     "Kyshawn George": "Out",
     "LeBron James": "Out",
     "Leaky Black": "Out",
-    "Luka Doncic": "Doubtful",
+    "Luka Doncic": "Out",
     "Miles McBride": "Out",
     "Mohamed Diawara": "Out",
     "Moses Moody": "Out",
@@ -110,7 +109,6 @@
     "Shaedon Sharpe": "Out",
     "Shai Gilgeous-Alexander": "Out",
     "Spencer Jones": "Out",
-    "Stephen Curry": "Probable",
     "Taurean Prince": "Out",
     "Terrence Shannon Jr.": "Out",
     "Thomas Sorber": "Out",
@@ -124,5 +122,5 @@
     "Vit Krejci": "Out",
     "Zack Austin": "Out"
   },
-  "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-27_07_00PM.pdf"
+  "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-27_08_00PM.pdf"
 }
