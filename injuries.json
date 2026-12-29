@@ -1,7 +1,7 @@
 {
-  "count": 33,
+  "count": 35,
   "date_et": "2026-12-28",
-  "generated_at_utc": "2026-12-29T00:25:06Z",
+  "generated_at_utc": "2026-12-29T02:11:56Z",
   "ok": true,
   "players": {
     "AJ Johnson": "Out",
@@ -12,6 +12,8 @@
     "DeMar DeRozan": "Out",
     "Dillon Brooks": "Out",
     "Draymond Green": "Out",
+    "Drew Timme": "Out",
+    "Duop Reath": "Out",
     "Ernest Udeh Jr.": "Out",
     "Jaron Pierre Jr.": "Out",
     "Jaylen Clark": "Out",
@@ -28,7 +30,7 @@
     "Moses Moody": "Out",
     "Nae'Qwan Tomlin": "Out",
     "Norchad Omier": "Out",
-    "Rui Hachimura": "Doubtful",
+    "Rui Hachimura": "Out",
     "Scottie Barnes": "Out",
     "Spencer Jones": "Out",
     "Stephen Curry": "Out",
@@ -38,5 +40,5 @@
     "Tyreke Key": "Out",
     "Zack Austin": "Out"
   },
-  "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-28_07_15PM.pdf"
+  "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-28_09_00PM.pdf"
 }
