@@ -1,7 +1,7 @@
 {
-  "count": 90,
+  "count": 91,
   "date_et": "2026-12-29",
-  "generated_at_utc": "2026-12-29T20:53:25Z",
+  "generated_at_utc": "2026-12-29T21:27:03Z",
   "ok": true,
   "players": {
     "Aaron Wiggins": "Out",
@@ -13,6 +13,7 @@
     "Ben Sheppard": "Out",
     "Ben Simmons": "Out",
     "Bradley Beal": "Out",
+    "Branden Carlson": "Questionable",
     "Bruce Thornton": "Out",
     "CJ McCollum": "Probable",
     "Cameron Carr": "Out",
@@ -23,7 +24,6 @@
     "Coby White": "Out",
     "Corey Kispert": "Questionable",
     "Dailyn Swain": "Out",
-    "Damian Lillard": "Questionable",
     "Darius Garland": "Doubtful",
     "De'Aaron Fox": "Out",
     "Dereck Lively II": "Out",
@@ -42,9 +42,10 @@
     "Jalen Williams": "Out",
     "Jarace Walker": "Questionable",
     "Jayden Quaintance": "Out",
-    "Jaylen Brown": "Questionable",
+    "Jaylen Brown": "Out",
     "Jaylin Sellers": "Out",
     "Jaylin Williams": "Out",
+    "Jayson Kent": "Questionable",
     "Jett Howard": "Out",
     "Joel Embiid": "Questionable",
     "John Tonje": "Questionable",
@@ -95,5 +96,5 @@
     "Vladislav Goldin": "Out",
     "Zach Collins": "Questionable"
   },
-  "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-29_03_45PM.pdf"
+  "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-29_04_15PM.pdf"
 }
