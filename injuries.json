@@ -1,14 +1,13 @@
 {
-  "count": 53,
+  "count": 58,
   "date_et": "2026-12-30",
   "date_tomorrow": "2026-12-31",
-  "generated_at_utc": "2026-12-30T20:39:35Z",
-  "not_submitted": [
-    "HOU"
-  ],
+  "generated_at_utc": "2026-12-30T21:18:51Z",
+  "not_submitted": [],
   "ok": true,
   "players": {
     "AJ Johnson": "Out",
+    "Alperen Sengun": "Questionable",
     "Anthony Davis": "Out",
     "Ariel Hukporti": "Out",
     "Cade Cunningham": "Out",
@@ -19,6 +18,7 @@
     "Devin Carter": "Out",
     "Dillon Brooks": "Out",
     "Draymond Green": "Out",
+    "Fred VanVleet": "Out",
     "Gary Payton II": "Questionable",
     "Harrison Ingram": "Out",
     "Immanuel Quickley": "Questionable",
@@ -33,10 +33,12 @@
     "John Collins": "Out",
     "Jonas Aidoo": "Out",
     "Josh Green": "Out",
+    "Julian Phillips": "Out",
     "Julian Reese": "Out",
     "Justin Champagnie": "Out",
     "Jusuf Nurkic": "Out",
     "Kawhi Leonard": "Out",
+    "Kevin Durant": "Out",
     "Koa Peat": "Out",
     "Kristaps Porzingis": "Out",
     "Kyshawn George": "Out",
@@ -52,6 +54,7 @@
     "Saddiq Bey": "Out",
     "Scottie Barnes": "Out",
     "Stephen Curry": "Out",
+    "Tari Eason": "Questionable",
     "Taurean Prince": "Out",
     "Tobe Awaka": "Out",
     "Tolu Smith": "Questionable",
@@ -63,7 +66,7 @@
     "Zach Collins": "Probable"
   },
   "players_tomorrow": {},
-  "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-30_03_30PM.pdf",
+  "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-30_04_15PM.pdf",
   "tomorrow_not_submitted": [
     "ATL",
     "BKN",
