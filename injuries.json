@@ -1,7 +1,8 @@
 {
   "count": 42,
   "date_et": "2026-12-30",
-  "generated_at_utc": "2026-12-30T15:52:33Z",
+  "date_tomorrow": "2026-12-31",
+  "generated_at_utc": "2026-12-30T16:07:11Z",
   "ok": true,
   "players": {
     "AJ Johnson": "Out",
@@ -47,5 +48,7 @@
     "Will Richard": "Questionable",
     "Will Riley": "Questionable"
   },
-  "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-30_10_45AM.pdf"
+  "players_tomorrow": {},
+  "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-30_11_00AM.pdf",
+  "tomorrow_not_submitted": []
 }
