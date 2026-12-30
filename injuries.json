@@ -1,8 +1,8 @@
 {
-  "count": 52,
+  "count": 53,
   "date_et": "2026-12-30",
   "date_tomorrow": "2026-12-31",
-  "generated_at_utc": "2026-12-30T20:02:07Z",
+  "generated_at_utc": "2026-12-30T20:39:35Z",
   "not_submitted": [
     "HOU"
   ],
@@ -19,6 +19,7 @@
     "Devin Carter": "Out",
     "Dillon Brooks": "Out",
     "Draymond Green": "Out",
+    "Gary Payton II": "Questionable",
     "Harrison Ingram": "Out",
     "Immanuel Quickley": "Questionable",
     "Jalen Duren": "Questionable",
@@ -62,7 +63,7 @@
     "Zach Collins": "Probable"
   },
   "players_tomorrow": {},
-  "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-30_03_00PM.pdf",
+  "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-30_03_30PM.pdf",
   "tomorrow_not_submitted": [
     "ATL",
     "BKN",
