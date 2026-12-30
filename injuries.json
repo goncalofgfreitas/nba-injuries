@@ -1,16 +1,16 @@
 {
-  "count": 49,
+  "count": 52,
   "date_et": "2026-12-30",
   "date_tomorrow": "2026-12-31",
-  "generated_at_utc": "2026-12-30T19:19:33Z",
+  "generated_at_utc": "2026-12-30T20:02:07Z",
   "not_submitted": [
-    "HOU",
-    "PHI"
+    "HOU"
   ],
   "ok": true,
   "players": {
     "AJ Johnson": "Out",
     "Anthony Davis": "Out",
+    "Ariel Hukporti": "Out",
     "Cade Cunningham": "Out",
     "Chucky Hepburn": "Out",
     "Dailyn Swain": "Out",
@@ -28,6 +28,7 @@
     "Jaxson Hayes": "Questionable",
     "Jaylin Sellers": "Out",
     "Jimmy Butler III": "Out",
+    "Joel Embiid": "Out",
     "John Collins": "Out",
     "Jonas Aidoo": "Out",
     "Josh Green": "Out",
@@ -38,6 +39,7 @@
     "Koa Peat": "Out",
     "Kristaps Porzingis": "Out",
     "Kyshawn George": "Out",
+    "LeBron James": "Out",
     "Malik Dia": "Out",
     "Mark Williams": "Out",
     "Michael Porter Jr.": "Questionable",
@@ -60,7 +62,7 @@
     "Zach Collins": "Probable"
   },
   "players_tomorrow": {},
-  "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-30_02_15PM.pdf",
+  "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-30_03_00PM.pdf",
   "tomorrow_not_submitted": [
     "ATL",
     "BKN",
