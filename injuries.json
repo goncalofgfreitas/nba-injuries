@@ -1,8 +1,8 @@
 {
-  "count": 43,
+  "count": 42,
   "date_et": "2026-12-30",
   "date_tomorrow": "2026-12-31",
-  "generated_at_utc": "2026-12-30T17:02:27Z",
+  "generated_at_utc": "2026-12-30T17:52:31Z",
   "not_submitted": [
     "CHI",
     "HOU",
@@ -34,8 +34,7 @@
     "Kawhi Leonard": "Out",
     "Koa Peat": "Out",
     "Kristaps Porzingis": "Out",
-    "Kyshawn George": "Questionable",
-    "Landry Shamet": "Probable",
+    "Kyshawn George": "Out",
     "Malik Dia": "Out",
     "Mark Williams": "Out",
     "Michael Porter Jr.": "Questionable",
@@ -52,10 +51,10 @@
     "Tristan Vukcevic": "Out",
     "Ugonna Onyenso": "Out",
     "Will Richard": "Questionable",
-    "Will Riley": "Questionable"
+    "Will Riley": "Out"
   },
   "players_tomorrow": {},
-  "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-30_12_00PM.pdf",
+  "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-30_12_45PM.pdf",
   "tomorrow_not_submitted": [
     "ATL",
     "BKN",
