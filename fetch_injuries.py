@@ -122,7 +122,7 @@ def unchanged(payload):
         written = datetime.strptime(old["generated_at_utc"], "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc)
     except (OSError, ValueError, KeyError):
         return False
-    same = all(old.get(k) == payload[k] for k in ("ok", "date_et", "report_url", "players", "players_tomorrow", "tomorrow_not_submitted"))
+    same = all(old.get(k) == payload[k] for k in ("ok", "date_et", "report_url", "players", "players_tomorrow", "tomorrow_not_submitted", "not_submitted"))
     return same and datetime.now(timezone.utc) - written < timedelta(minutes=HEARTBEAT_MIN)
 
 
@@ -147,25 +147,39 @@ def parse_line(line):
 def parse_report(pdf_bytes, stop_value, stop_after=None):
     """Read the PDF: today's players (up to tomorrow's date), and, when stop_after is given, also
     tomorrow's players (up to the day after) and the teams that haven't filed tomorrow's report yet."""
-    today, tomorrow, pending = {}, {}, set()
+    today, tomorrow, pending, pending_today = {}, {}, set(), set()
     with pdfplumber.open(io.BytesIO(pdf_bytes)) as pdf:
         text = "\n".join(page.extract_text() or "" for page in pdf.pages)
+
+    def not_submitted(line):
+        """Teams on a "NOT YET SUBMITTED" line (the PDF text often loses its spaces:
+        "SanAntonioSpurs NOTYETSUBMITTED")."""
+        flat = line.replace(" ", "")
+        if "NOTYETSUBMITTED" not in flat.upper():
+            return None
+        return {code for name, code in TEAMS.items() if name.replace(" ", "") in flat}
+
     head, _, rest = text.partition(stop_value)
     for line in head.splitlines():  # process each line separately to avoid capturing team names
+        teams = not_submitted(line)
+        if teams is not None:
+            pending_today.update(teams)
+            continue
         parsed = parse_line(line)
         if parsed:
             today[parsed[0]] = parsed[1]
     if stop_after is None or not rest:
-        return today, tomorrow, pending
+        return today, tomorrow, pending, pending_today
     rest = rest.split(stop_after)[0]
     for line in rest.splitlines():
-        if "NOT YET SUBMITTED" in line.upper():
-            pending.update(code for name, code in TEAMS.items() if name in line)
+        teams = not_submitted(line)
+        if teams is not None:
+            pending.update(teams)
             continue
         parsed = parse_line(line)
         if parsed:
             tomorrow[parsed[0]] = parsed[1]
-    return today, tomorrow, pending
+    return today, tomorrow, pending, pending_today
 
 
 def main():
@@ -178,7 +192,7 @@ def main():
     response = requests.get(report_url, headers=HEADERS, timeout=60)
     response.raise_for_status()
 
-    injuries, tomorrow, pending = parse_report(response.content, stop_value, stop_after)
+    injuries, tomorrow, pending, pending_today = parse_report(response.content, stop_value, stop_after)
 
     payload = {
         # ok=False means nothing was parsed, so consumers should not trust the list
@@ -188,6 +202,7 @@ def main():
         "report_url": report_url,
         "count": len(injuries),
         "players": injuries,
+        "not_submitted": sorted(pending_today),   # teams playing today with no report yet
         # tomorrow's games, as far as the report has them (teams file by 5 pm the day before)
         "date_tomorrow": (now_et + timedelta(days=1)).strftime("%Y-%m-%d"),
         "players_tomorrow": tomorrow,
