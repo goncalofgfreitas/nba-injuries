@@ -1,8 +1,13 @@
 {
-  "count": 42,
+  "count": 43,
   "date_et": "2026-12-30",
   "date_tomorrow": "2026-12-31",
-  "generated_at_utc": "2026-12-30T16:30:01Z",
+  "generated_at_utc": "2026-12-30T17:02:27Z",
+  "not_submitted": [
+    "CHI",
+    "HOU",
+    "PHI"
+  ],
   "ok": true,
   "players": {
     "AJ Johnson": "Out",
@@ -33,11 +38,12 @@
     "Landry Shamet": "Probable",
     "Malik Dia": "Out",
     "Mark Williams": "Out",
+    "Michael Porter Jr.": "Questionable",
     "Miles McBride": "Out",
     "Mohamed Diawara": "Out",
     "Moses Moody": "Out",
     "Nate Bittle": "Questionable",
-    "Saddiq Bey": "Questionable",
+    "Saddiq Bey": "Out",
     "Scottie Barnes": "Out",
     "Stephen Curry": "Out",
     "Taurean Prince": "Out",
@@ -49,6 +55,25 @@
     "Will Riley": "Questionable"
   },
   "players_tomorrow": {},
-  "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-30_11_15AM.pdf",
-  "tomorrow_not_submitted": []
+  "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-30_12_00PM.pdf",
+  "tomorrow_not_submitted": [
+    "ATL",
+    "BKN",
+    "CHA",
+    "CLE",
+    "DEN",
+    "IND",
+    "LAC",
+    "LAL",
+    "MIA",
+    "MIL",
+    "MIN",
+    "NOP",
+    "NYK",
+    "OKC",
+    "ORL",
+    "PHX",
+    "SAC",
+    "SAS"
+  ]
 }
