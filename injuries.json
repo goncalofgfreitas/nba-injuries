@@ -2,7 +2,7 @@
   "count": 42,
   "date_et": "2026-12-30",
   "date_tomorrow": "2026-12-31",
-  "generated_at_utc": "2026-12-30T16:07:11Z",
+  "generated_at_utc": "2026-12-30T16:30:01Z",
   "ok": true,
   "players": {
     "AJ Johnson": "Out",
@@ -49,6 +49,6 @@
     "Will Riley": "Questionable"
   },
   "players_tomorrow": {},
-  "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-30_11_00AM.pdf",
+  "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-30_11_15AM.pdf",
   "tomorrow_not_submitted": []
 }
