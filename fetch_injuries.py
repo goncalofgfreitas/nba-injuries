@@ -24,7 +24,16 @@ PLAYER_PATTERN = re.compile(
 ET = ZoneInfo("America/New_York")
 STATIC_REPORT_URL = "https://ak-static.cms.nba.com/referee/injury/Injury-Report_{date}_{hh}_{mm}{ap}.pdf"
 REPORT_NAME = re.compile(r"Injury-Report_(\d{4}-\d{2}-\d{2})_(\d{2})_(\d{2})(AM|PM)\.pdf$", re.I)
-HEARTBEAT_MIN = 14   # rewrite the file at least this often, so "checked N min ago" stays truthful
+HEARTBEAT_MIN = 14
+TEAMS = {  # full names as the report writes them -> tricodes
+    "Atlanta Hawks": "ATL", "Boston Celtics": "BOS", "Brooklyn Nets": "BKN", "Charlotte Hornets": "CHA",
+    "Chicago Bulls": "CHI", "Cleveland Cavaliers": "CLE", "Dallas Mavericks": "DAL", "Denver Nuggets": "DEN",
+    "Detroit Pistons": "DET", "Golden State Warriors": "GSW", "Houston Rockets": "HOU", "Indiana Pacers": "IND",
+    "LA Clippers": "LAC", "Los Angeles Clippers": "LAC", "Los Angeles Lakers": "LAL", "Memphis Grizzlies": "MEM",
+    "Miami Heat": "MIA", "Milwaukee Bucks": "MIL", "Minnesota Timberwolves": "MIN", "New Orleans Pelicans": "NOP",
+    "New York Knicks": "NYK", "Oklahoma City Thunder": "OKC", "Orlando Magic": "ORL", "Philadelphia 76ers": "PHI",
+    "Phoenix Suns": "PHX", "Portland Trail Blazers": "POR", "Sacramento Kings": "SAC", "San Antonio Spurs": "SAS",
+    "Toronto Raptors": "TOR", "Utah Jazz": "UTA", "Washington Wizards": "WAS"}   # rewrite the file at least this often, so "checked N min ago" stays truthful
 
 
 def eastern_now():
@@ -113,7 +122,7 @@ def unchanged(payload):
         written = datetime.strptime(old["generated_at_utc"], "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc)
     except (OSError, ValueError, KeyError):
         return False
-    same = all(old.get(k) == payload[k] for k in ("ok", "date_et", "report_url", "players"))
+    same = all(old.get(k) == payload[k] for k in ("ok", "date_et", "report_url", "players", "players_tomorrow", "tomorrow_not_submitted"))
     return same and datetime.now(timezone.utc) - written < timedelta(minutes=HEARTBEAT_MIN)
 
 
@@ -135,43 +144,41 @@ def parse_line(line):
     return f"{first_name} {last_name}", status
 
 
-def parse_report(pdf_bytes, stop_value):
-    """Read the PDF and collect players, stopping at tomorrow's date."""
-    injuries = {}
-
+def parse_report(pdf_bytes, stop_value, stop_after=None):
+    """Read the PDF: today's players (up to tomorrow's date), and, when stop_after is given, also
+    tomorrow's players (up to the day after) and the teams that haven't filed tomorrow's report yet."""
+    today, tomorrow, pending = {}, {}, set()
     with pdfplumber.open(io.BytesIO(pdf_bytes)) as pdf:
-        for page in pdf.pages:
-            text = page.extract_text()
-            if not text:
-                continue
-
-            stop_found = stop_value in text
-            if stop_found:
-                text = text.split(stop_value)[0]
-
-            # Process each line separately to avoid capturing team names
-            for line in text.splitlines():
-                parsed = parse_line(line)
-                if parsed:
-                    name, status = parsed
-                    injuries[name] = status
-
-            if stop_found:
-                break
-
-    return injuries
+        text = "\n".join(page.extract_text() or "" for page in pdf.pages)
+    head, _, rest = text.partition(stop_value)
+    for line in head.splitlines():  # process each line separately to avoid capturing team names
+        parsed = parse_line(line)
+        if parsed:
+            today[parsed[0]] = parsed[1]
+    if stop_after is None or not rest:
+        return today, tomorrow, pending
+    rest = rest.split(stop_after)[0]
+    for line in rest.splitlines():
+        if "NOT YET SUBMITTED" in line.upper():
+            pending.update(code for name, code in TEAMS.items() if name in line)
+            continue
+        parsed = parse_line(line)
+        if parsed:
+            tomorrow[parsed[0]] = parsed[1]
+    return today, tomorrow, pending
 
 
 def main():
     # The NBA report uses US Eastern dates, and the GitHub runner clock is UTC
     now_et = eastern_now()
     stop_value = (now_et + timedelta(days=1)).strftime("%m/%d/%Y")
+    stop_after = (now_et + timedelta(days=2)).strftime("%m/%d/%Y")
 
     report_url = latest_report_url()
     response = requests.get(report_url, headers=HEADERS, timeout=60)
     response.raise_for_status()
 
-    injuries = parse_report(response.content, stop_value)
+    injuries, tomorrow, pending = parse_report(response.content, stop_value, stop_after)
 
     payload = {
         # ok=False means nothing was parsed, so consumers should not trust the list
@@ -181,6 +188,10 @@ def main():
         "report_url": report_url,
         "count": len(injuries),
         "players": injuries,
+        # tomorrow's games, as far as the report has them (teams file by 5 pm the day before)
+        "date_tomorrow": (now_et + timedelta(days=1)).strftime("%Y-%m-%d"),
+        "players_tomorrow": tomorrow,
+        "tomorrow_not_submitted": sorted(pending),
     }
 
     if unchanged(payload):
