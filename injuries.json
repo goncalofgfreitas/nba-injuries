@@ -1,7 +1,7 @@
 {
-  "count": 81,
+  "count": 76,
   "date_et": "2026-12-29",
-  "generated_at_utc": "2026-12-30T02:26:47Z",
+  "generated_at_utc": "2026-12-30T03:15:07Z",
   "ok": true,
   "players": {
     "Aaron Wiggins": "Out",
@@ -12,7 +12,6 @@
     "Ben Sheppard": "Out",
     "Ben Simmons": "Out",
     "Bradley Beal": "Out",
-    "Branden Carlson": "Questionable",
     "Bruce Thornton": "Out",
     "Cameron Carr": "Out",
     "Cason Wallace": "Out",
@@ -29,7 +28,6 @@
     "Franz Wagner": "Out",
     "GG Jackson": "Out",
     "Goga Bitadze": "Out",
-    "Hansen Yang": "Questionable",
     "Henri Veesaar": "Out",
     "Izaiyah Nelson": "Out",
     "Jahmai Mashack": "Out",
@@ -41,10 +39,9 @@
     "Jaylen Brown": "Out",
     "Jaylin Sellers": "Out",
     "Jaylin Williams": "Out",
-    "Jayson Kent": "Questionable",
+    "Jayson Kent": "Out",
     "Jett Howard": "Out",
-    "Joel Embiid": "Questionable",
-    "John Tonje": "Questionable",
+    "John Tonje": "Out",
     "Jonathan Isaac": "Out",
     "Jonathan Mogbo": "Out",
     "Jordan Miller": "Out",
@@ -57,9 +54,7 @@
     "Kris Murray": "Out",
     "Kyle Kuzma": "Out",
     "Kyrie Irving": "Out",
-    "LeBron James": "Questionable",
     "Leaky Black": "Out",
-    "Luka Doncic": "Questionable",
     "Maliq Brown": "Out",
     "Mouhamed Gueye": "Out",
     "Myles Turner": "Out",
@@ -76,7 +71,7 @@
     "Ryan Rollins": "Out",
     "Sean Pedulla": "Out",
     "Shaedon Sharpe": "Out",
-    "Tari Eason": "Questionable",
+    "Tari Eason": "Out",
     "Thomas Sorber": "Out",
     "Tobe Awaka": "Out",
     "Tobi Lawal": "Out",
@@ -86,5 +81,5 @@
     "Vit Krejci": "Out",
     "Vladislav Goldin": "Out"
   },
-  "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-29_09_15PM.pdf"
+  "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-29_10_15PM.pdf"
 }
