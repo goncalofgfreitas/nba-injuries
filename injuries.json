@@ -2,7 +2,7 @@
   "count": 58,
   "date_et": "2026-12-30",
   "date_tomorrow": "2026-12-31",
-  "generated_at_utc": "2026-12-30T21:18:51Z",
+  "generated_at_utc": "2026-12-30T21:57:34Z",
   "not_submitted": [],
   "ok": true,
   "players": {
@@ -65,8 +65,20 @@
     "Will Riley": "Out",
     "Zach Collins": "Probable"
   },
-  "players_tomorrow": {},
-  "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-30_04_15PM.pdf",
+  "players_tomorrow": {
+    "Franz Wagner": "Out",
+    "Goga Bitadze": "Out",
+    "Izaiyah Nelson": "Out",
+    "Jaime Jaquez Jr.": "Out",
+    "Jonathan Isaac": "Out",
+    "Kam Jones": "Out",
+    "Kyle Kuzma": "Out",
+    "Myles Turner": "Out",
+    "Noah Penda": "Out",
+    "Paolo Banchero": "Out",
+    "Ryan Rollins": "Out"
+  },
+  "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-30_04_45PM.pdf",
   "tomorrow_not_submitted": [
     "ATL",
     "BKN",
@@ -77,12 +89,10 @@
     "LAC",
     "LAL",
     "MIA",
-    "MIL",
     "MIN",
     "NOP",
     "NYK",
     "OKC",
-    "ORL",
     "PHX",
     "SAC",
     "SAS"
