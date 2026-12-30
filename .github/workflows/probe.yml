@@ -1,0 +1,23 @@
+name: Probe tomorrow parsing (temporary)
+on: workflow_dispatch
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - run: pip install -r requirements.txt
+      - run: |
+          python - <<'PY'
+          import requests, fetch_injuries as f
+          for url in ["https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-29_08_30PM.pdf",
+                      "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-29_05_30PM.pdf"]:
+              r = requests.get(url, headers=f.HEADERS, timeout=60)
+              print(url, r.status_code)
+              if r.status_code != 200: continue
+              today, tom, pend = f.parse_report(r.content, "12/30/2026", "12/31/2026")
+              print("today", len(today), "tomorrow", len(tom), "not submitted", sorted(pend))
+              print(list(tom.items())[:8])
+          PY
