@@ -1,7 +1,7 @@
 {
-  "count": 80,
+  "count": 82,
   "date_et": "2026-12-29",
-  "generated_at_utc": "2026-12-29T23:57:36Z",
+  "generated_at_utc": "2026-12-30T00:30:45Z",
   "ok": true,
   "players": {
     "Aaron Wiggins": "Out",
@@ -22,6 +22,7 @@
     "Coby White": "Out",
     "Dailyn Swain": "Out",
     "Darius Garland": "Out",
+    "David JonesGarcia": "Out",
     "De'Aaron Fox": "Out",
     "Dereck Lively II": "Out",
     "Donovan Clingan": "Questionable",
@@ -32,6 +33,7 @@
     "Hansen Yang": "Questionable",
     "Henri Veesaar": "Out",
     "Izaiyah Nelson": "Out",
+    "Jahmai Mashack": "Out",
     "Jaime Jaquez Jr.": "Out",
     "Jalen Johnson": "Out",
     "Jalen Smith": "Out",
@@ -53,12 +55,13 @@
     "Keegan Murray": "Out",
     "Keldon Johnson": "Out",
     "Kon Knueppel": "Out",
-    "Kris Murray": "Questionable",
+    "Kris Murray": "Out",
     "Kyle Kuzma": "Out",
     "Kyrie Irving": "Out",
     "LeBron James": "Questionable",
     "Leaky Black": "Out",
     "Luka Doncic": "Questionable",
+    "Maliq Brown": "Out",
     "Mouhamed Gueye": "Out",
     "Myles Turner": "Out",
     "Nick Martinelli": "Out",
@@ -81,9 +84,8 @@
     "Tre Donaldson": "Out",
     "Ty Jerome": "Out",
     "Tyrese Haliburton": "Out",
-    "Victor Wembanyama": "Questionable",
     "Vit Krejci": "Out",
     "Vladislav Goldin": "Out"
   },
-  "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-29_06_45PM.pdf"
+  "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-29_07_30PM.pdf"
 }
