@@ -2,7 +2,7 @@
   "count": 82,
   "date_et": "2026-12-31",
   "date_tomorrow": "2027-01-01",
-  "generated_at_utc": "2026-12-31T21:14:44Z",
+  "generated_at_utc": "2026-12-31T21:46:21Z",
   "not_submitted": [],
   "ok": true,
   "players": {
@@ -89,20 +89,35 @@
     "Zack Austin": "Out",
     "Zion Williamson": "Out"
   },
-  "players_tomorrow": {},
-  "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-31_04_00PM.pdf",
+  "players_tomorrow": {
+    "Alex Sarr": "Questionable",
+    "Anthony Davis": "Out",
+    "Cade Cunningham": "Out",
+    "Elijah Harkless": "Questionable",
+    "Immanuel Quickley": "Questionable",
+    "Jakob Poeltl": "Questionable",
+    "Jamir Watkins": "Out",
+    "John Collins": "Out",
+    "Justin Champagnie": "Out",
+    "Kawhi Leonard": "Out",
+    "Kyshawn George": "Out",
+    "Scottie Barnes": "Out",
+    "Taurean Prince": "Out",
+    "Trayce Jackson-Davis": "Out",
+    "Tristan Vukcevic": "Out",
+    "Ugonna Onyenso": "Out",
+    "Will Riley": "Questionable"
+  },
+  "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-31_04_45PM.pdf",
   "tomorrow_not_submitted": [
     "BOS",
     "DAL",
-    "DET",
     "HOU",
     "LAC",
     "MIL",
     "ORL",
     "PHI",
     "SAS",
-    "TOR",
-    "UTA",
-    "WAS"
+    "UTA"
   ]
 }
