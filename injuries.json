@@ -1,8 +1,8 @@
 {
-  "count": 71,
+  "count": 73,
   "date_et": "2026-12-31",
   "date_tomorrow": "2027-01-01",
-  "generated_at_utc": "2026-12-31T16:49:47Z",
+  "generated_at_utc": "2026-12-31T17:29:54Z",
   "not_submitted": [
     "NOP",
     "NYK",
@@ -26,6 +26,7 @@
     "Chet Holmgren": "Out",
     "Coby White": "Out",
     "Darius Garland": "Questionable",
+    "David JonesGarcia": "Out",
     "De'Aaron Fox": "Out",
     "De'Andre Hunter": "Questionable",
     "Derrick Jones Jr.": "Out",
@@ -56,6 +57,7 @@
     "Kon Knueppel": "Out",
     "Kyle Kuzma": "Out",
     "Leaky Black": "Out",
+    "Maliq Brown": "Out",
     "Michael Ajayi": "Out",
     "Mouhamed Gueye": "Out",
     "Myles Turner": "Out",
@@ -83,7 +85,7 @@
     "Zack Austin": "Out"
   },
   "players_tomorrow": {},
-  "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-31_11_45AM.pdf",
+  "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-31_12_15PM.pdf",
   "tomorrow_not_submitted": [
     "BOS",
     "DAL",
