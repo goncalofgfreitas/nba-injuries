@@ -1,8 +1,8 @@
 {
-  "count": 70,
+  "count": 71,
   "date_et": "2026-12-31",
   "date_tomorrow": "2027-01-01",
-  "generated_at_utc": "2026-12-31T14:36:22Z",
+  "generated_at_utc": "2026-12-31T15:22:43Z",
   "not_submitted": [
     "NOP",
     "NYK",
@@ -34,6 +34,7 @@
     "Franz Wagner": "Out",
     "Gabe Vincent": "Out",
     "Goga Bitadze": "Out",
+    "Grant Williams": "Out",
     "Henri Veesaar": "Out",
     "Izaiyah Nelson": "Out",
     "Jaime Jaquez Jr.": "Out",
@@ -82,7 +83,7 @@
     "Zack Austin": "Out"
   },
   "players_tomorrow": {},
-  "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-31_09_30AM.pdf",
+  "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-31_10_15AM.pdf",
   "tomorrow_not_submitted": [
     "BOS",
     "DAL",
