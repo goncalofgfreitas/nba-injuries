@@ -2,7 +2,7 @@
   "count": 53,
   "date_et": "2026-12-30",
   "date_tomorrow": "2026-12-31",
-  "generated_at_utc": "2026-12-31T00:02:32Z",
+  "generated_at_utc": "2026-12-31T00:47:31Z",
   "not_submitted": [],
   "ok": true,
   "players": {
@@ -67,6 +67,7 @@
     "Asa Newell": "Out",
     "Baba Miller": "Questionable",
     "Ben Sheppard": "Out",
+    "Ben Simmons": "Out",
     "Bones Hyland": "Out",
     "Bradley Beal": "Out",
     "Cameron Carr": "Probable",
@@ -75,9 +76,11 @@
     "Coby White": "Out",
     "Darius Garland": "Questionable",
     "De'Aaron Fox": "Out",
+    "De'Andre Hunter": "Questionable",
     "Derrick Jones Jr.": "Out",
     "Ernest Udeh Jr.": "Out",
     "Franz Wagner": "Out",
+    "Gabe Vincent": "Out",
     "Goga Bitadze": "Out",
     "Henri Veesaar": "Out",
     "Izaiyah Nelson": "Out",
@@ -91,12 +94,15 @@
     "Joan Beringer": "Out",
     "Jonathan Isaac": "Out",
     "Jonathan Kuminga": "Out",
+    "Jonathan Mogbo": "Out",
     "Jordan Miller": "Out",
     "Kam Jones": "Out",
     "Keaton Wagler": "Questionable",
+    "Keegan Murray": "Questionable",
     "Keldon Johnson": "Out",
     "Kon Knueppel": "Out",
     "Kyle Kuzma": "Out",
+    "Leaky Black": "Out",
     "Michael Ajayi": "Out",
     "Mouhamed Gueye": "Out",
     "Myles Turner": "Out",
@@ -111,6 +117,7 @@
     "RayJ Dennis": "Questionable",
     "Rui Hachimura": "Out",
     "Ryan Rollins": "Out",
+    "Sean Pedulla": "Out",
     "Spencer Jones": "Out",
     "T.J. McConnell": "Questionable",
     "Terrence Shannon Jr.": "Out",
@@ -121,12 +128,11 @@
     "Vladislav Goldin": "Out",
     "Zack Austin": "Out"
   },
-  "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-30_07_00PM.pdf",
+  "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-30_07_45PM.pdf",
   "tomorrow_not_submitted": [
     "BKN",
     "NOP",
     "NYK",
-    "PHX",
-    "SAC"
+    "PHX"
   ]
 }
