@@ -2,7 +2,7 @@
   "count": 82,
   "date_et": "2026-12-31",
   "date_tomorrow": "2027-01-01",
-  "generated_at_utc": "2026-12-31T22:54:57Z",
+  "generated_at_utc": "2026-12-31T23:22:04Z",
   "not_submitted": [],
   "ok": true,
   "players": {
@@ -85,13 +85,14 @@
     "Trevon Brazile": "Out",
     "Tyrese Haliburton": "Out",
     "Vladislav Goldin": "Out",
-    "Walker Kessler": "Questionable",
+    "Walker Kessler": "Out",
     "Zack Austin": "Out",
     "Zion Williamson": "Out"
   },
   "players_tomorrow": {
     "Alex Sarr": "Questionable",
     "Anthony Davis": "Out",
+    "Ariel Hukporti": "Out",
     "Cade Cunningham": "Out",
     "Caleb Martin": "Doubtful",
     "Cooper Flagg": "Doubtful",
@@ -106,6 +107,7 @@
     "Julian Phillips": "Out",
     "Justin Champagnie": "Out",
     "Kawhi Leonard": "Out",
+    "Kentavious Caldwell-Pope": "Questionable",
     "Kyrie Irving": "Out",
     "Kyshawn George": "Out",
     "P.J. Washington": "Out",
@@ -116,15 +118,15 @@
     "Trayce Jackson-Davis": "Out",
     "Tristan Vukcevic": "Out",
     "Ugonna Onyenso": "Out",
+    "VJ Edgecombe": "Questionable",
     "Will Riley": "Questionable"
   },
-  "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-31_05_45PM.pdf",
+  "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-31_06_15PM.pdf",
   "tomorrow_not_submitted": [
     "BOS",
     "LAC",
     "MIL",
     "ORL",
-    "PHI",
     "SAS",
     "UTA"
   ]
