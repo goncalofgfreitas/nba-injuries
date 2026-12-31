@@ -1,11 +1,9 @@
 {
-  "count": 79,
+  "count": 82,
   "date_et": "2026-12-31",
   "date_tomorrow": "2027-01-01",
-  "generated_at_utc": "2026-12-31T20:03:18Z",
-  "not_submitted": [
-    "PHX"
-  ],
+  "generated_at_utc": "2026-12-31T20:37:51Z",
+  "not_submitted": [],
   "ok": true,
   "players": {
     "AJ Johnson": "Out",
@@ -27,6 +25,7 @@
     "De'Aaron Fox": "Out",
     "De'Andre Hunter": "Out",
     "Derrick Jones Jr.": "Out",
+    "Dillon Brooks": "Out",
     "Drake Powell": "Out",
     "Ernest Udeh Jr.": "Out",
     "Franz Wagner": "Out",
@@ -52,12 +51,14 @@
     "Julian Reese": "Out",
     "Kam Jones": "Out",
     "Keldon Johnson": "Out",
+    "Koa Peat": "Out",
     "Kon Knueppel": "Out",
     "Kyle Kuzma": "Out",
     "Landry Shamet": "Out",
     "Leaky Black": "Out",
     "Malik Dia": "Out",
     "Maliq Brown": "Out",
+    "Mark Williams": "Out",
     "Michael Ajayi": "Out",
     "Michael Porter Jr.": "Questionable",
     "Miles McBride": "Out",
@@ -89,7 +90,7 @@
     "Zion Williamson": "Out"
   },
   "players_tomorrow": {},
-  "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-31_03_00PM.pdf",
+  "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-31_03_30PM.pdf",
   "tomorrow_not_submitted": [
     "BOS",
     "DAL",
