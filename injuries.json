@@ -2,7 +2,7 @@
   "count": 65,
   "date_et": "2027-01-01",
   "date_tomorrow": "2027-01-02",
-  "generated_at_utc": "2027-01-01T21:23:56Z",
+  "generated_at_utc": "2027-01-01T21:54:53Z",
   "not_submitted": [],
   "ok": true,
   "players": {
@@ -74,18 +74,23 @@
   },
   "players_tomorrow": {
     "Dailyn Swain": "Out",
+    "Ernest Udeh Jr.": "Out",
     "Jalen Smith": "Out",
+    "Jarrett Allen": "Questionable",
     "Jaylin Sellers": "Out",
+    "Jaylon Tyson": "Questionable",
     "Josh Giddey": "Questionable",
-    "Tobe Awaka": "Out"
+    "Nae'Qwan Tomlin": "Out",
+    "Norchad Omier": "Out",
+    "Tobe Awaka": "Out",
+    "Zack Austin": "Out"
   },
-  "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2027-01-01_04_15PM.pdf",
+  "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2027-01-01_04_45PM.pdf",
   "tomorrow_not_submitted": [
     "ATL",
     "BKN",
     "BOS",
     "CHA",
-    "CLE",
     "DAL",
     "DEN",
     "GSW",
