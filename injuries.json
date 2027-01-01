@@ -1,13 +1,12 @@
 {
-  "count": 44,
+  "count": 49,
   "date_et": "2027-01-01",
   "date_tomorrow": "2027-01-02",
-  "generated_at_utc": "2027-01-01T16:37:36Z",
+  "generated_at_utc": "2027-01-01T17:18:40Z",
   "not_submitted": [
     "LAC",
     "MIL",
-    "ORL",
-    "SAS"
+    "ORL"
   ],
   "ok": true,
   "players": {
@@ -21,6 +20,7 @@
     "Cooper Flagg": "Doubtful",
     "Daniel Gafford": "Doubtful",
     "Darryn Peterson": "Out",
+    "De'Aaron Fox": "Out",
     "Dereck Lively II": "Out",
     "Devin Carter": "Doubtful",
     "Draymond Green": "Out",
@@ -30,15 +30,18 @@
     "Jakob Poeltl": "Questionable",
     "Jamir Watkins": "Out",
     "Jaxson Hayes": "Out",
+    "Jayden Quaintance": "Out",
     "Jayson Tatum": "Questionable",
     "Jett Howard": "Out",
     "John Collins": "Out",
     "Jonas Aidoo": "Questionable",
     "Josh Green": "Out",
+    "Julian Champagnie": "Out",
     "Julian Phillips": "Out",
     "Justin Champagnie": "Out",
     "Jusuf Nurkic": "Out",
     "Kawhi Leonard": "Out",
+    "Keldon Johnson": "Out",
     "Kentavious Caldwell-Pope": "Questionable",
     "Kristaps Porzingis": "Out",
     "Kyrie Irving": "Out",
@@ -47,6 +50,7 @@
     "Moses Moody": "Out",
     "P.J. Washington": "Out",
     "Scottie Barnes": "Out",
+    "Stephon Castle": "Out",
     "Tari Eason": "Questionable",
     "Taurean Prince": "Out",
     "Tobi Lawal": "Out",
@@ -57,7 +61,7 @@
     "Will Riley": "Questionable"
   },
   "players_tomorrow": {},
-  "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2027-01-01_11_30AM.pdf",
+  "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2027-01-01_12_15PM.pdf",
   "tomorrow_not_submitted": [
     "ATL",
     "BKN",
