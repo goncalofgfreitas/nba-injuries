@@ -1,13 +1,12 @@
 {
-  "count": 66,
+  "count": 65,
   "date_et": "2027-01-01",
   "date_tomorrow": "2027-01-02",
-  "generated_at_utc": "2027-01-01T20:55:37Z",
+  "generated_at_utc": "2027-01-01T21:23:56Z",
   "not_submitted": [],
   "ok": true,
   "players": {
     "Ace Bailey": "Out",
-    "Alex Sarr": "Questionable",
     "Anthony Gill": "Out",
     "Ariel Hukporti": "Out",
     "Baba Miller": "Out",
@@ -71,16 +70,21 @@
     "Tyreke Key": "Out",
     "Ugonna Onyenso": "Out",
     "VJ Edgecombe": "Questionable",
-    "Will Riley": "Questionable"
+    "Will Riley": "Out"
   },
-  "players_tomorrow": {},
-  "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2027-01-01_03_45PM.pdf",
+  "players_tomorrow": {
+    "Dailyn Swain": "Out",
+    "Jalen Smith": "Out",
+    "Jaylin Sellers": "Out",
+    "Josh Giddey": "Questionable",
+    "Tobe Awaka": "Out"
+  },
+  "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2027-01-01_04_15PM.pdf",
   "tomorrow_not_submitted": [
     "ATL",
     "BKN",
     "BOS",
     "CHA",
-    "CHI",
     "CLE",
     "DAL",
     "DEN",
