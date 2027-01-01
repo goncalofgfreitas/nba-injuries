@@ -1,8 +1,8 @@
 {
-  "count": 82,
+  "count": 80,
   "date_et": "2026-12-31",
   "date_tomorrow": "2027-01-01",
-  "generated_at_utc": "2027-01-01T00:21:25Z",
+  "generated_at_utc": "2027-01-01T01:33:12Z",
   "not_submitted": [],
   "ok": true,
   "players": {
@@ -24,7 +24,7 @@
     "David JonesGarcia": "Out",
     "De'Aaron Fox": "Out",
     "De'Andre Hunter": "Out",
-    "Dejounte Murray": "Questionable",
+    "Dejounte Murray": "Out",
     "Derrick Jones Jr.": "Out",
     "Dillon Brooks": "Out",
     "Drake Powell": "Out",
@@ -39,7 +39,6 @@
     "Jaime Jaquez Jr.": "Out",
     "Jalen Johnson": "Out",
     "Jalen Williams": "Out",
-    "Jaron Pierre Jr.": "Probable",
     "Jayden Quaintance": "Out",
     "Jaylen Clark": "Out",
     "Jaylon Tyson": "Out",
@@ -76,7 +75,6 @@
     "Quenton Jackson": "Out",
     "Rui Hachimura": "Out",
     "Ryan Rollins": "Out",
-    "Saddiq Bey": "Questionable",
     "Spencer Jones": "Out",
     "Terrence Shannon Jr.": "Out",
     "Thomas Sorber": "Out",
@@ -132,7 +130,7 @@
     "VJ Edgecombe": "Questionable",
     "Will Riley": "Questionable"
   },
-  "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-31_07_15PM.pdf",
+  "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-31_08_30PM.pdf",
   "tomorrow_not_submitted": [
     "LAC",
     "MIL",
