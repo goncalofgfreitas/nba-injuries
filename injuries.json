@@ -1,8 +1,8 @@
 {
-  "count": 41,
+  "count": 44,
   "date_et": "2027-01-01",
   "date_tomorrow": "2027-01-02",
-  "generated_at_utc": "2027-01-01T14:30:12Z",
+  "generated_at_utc": "2027-01-01T15:17:41Z",
   "not_submitted": [
     "LAC",
     "MIL",
@@ -13,7 +13,7 @@
   "players": {
     "Ace Bailey": "Out",
     "Alex Sarr": "Questionable",
-    "Anthony Davis": "Out",
+    "Anthony Gill": "Out",
     "Ariel Hukporti": "Out",
     "Cade Cunningham": "Out",
     "Caleb Martin": "Doubtful",
@@ -23,6 +23,7 @@
     "Darryn Peterson": "Out",
     "Dereck Lively II": "Out",
     "Devin Carter": "Doubtful",
+    "Draymond Green": "Out",
     "Elijah Harkless": "Questionable",
     "Harrison Ingram": "Questionable",
     "Immanuel Quickley": "Questionable",
@@ -39,9 +40,11 @@
     "Jusuf Nurkic": "Out",
     "Kawhi Leonard": "Out",
     "Kentavious Caldwell-Pope": "Questionable",
+    "Kristaps Porzingis": "Out",
     "Kyrie Irving": "Out",
     "Kyshawn George": "Out",
     "Mitchell Robinson": "Questionable",
+    "Moses Moody": "Out",
     "P.J. Washington": "Out",
     "Scottie Barnes": "Out",
     "Tari Eason": "Questionable",
@@ -54,7 +57,7 @@
     "Will Riley": "Questionable"
   },
   "players_tomorrow": {},
-  "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2027-01-01_09_30AM.pdf",
+  "report_url": "https://ak-static.cms.nba.com/referee/injury/Injury-Report_2027-01-01_10_15AM.pdf",
   "tomorrow_not_submitted": [
     "ATL",
     "BKN",
